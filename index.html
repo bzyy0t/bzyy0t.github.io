@@ -242,6 +242,19 @@
   .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
   .footer-links{display:flex;gap:8px}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
+
+  /* rainbow accent — a few pops only, used sparingly */
+  .rainbow-text{
+    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
+    background-size:300% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:rainbow-shift 8s linear infinite;
+  }
+  @keyframes rainbow-shift{
+    0%{background-position:0% 50%}
+    100%{background-position:300% 50%}
+  }
 </style>
 </head>
 <body>
@@ -262,13 +275,14 @@
     <section class="hero">
       <p class="hero-eyebrow">personal brand — est. from zero</p>
       <h1>bzyy0t</h1>
-      <p class="hero-tag">building from the ground up.</p>
+      <p class="hero-tag">building from the <span class="rainbow-text">ground up.</span></p>
       <p class="hero-sub">perspective, discipline &amp; daily mindset. no guru talk. just systems, real work, and documenting the process — every day.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram — @bzyy0t ↗</a>
         <a class="btn btn-ghost" href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">join the discord</a>
       </div>
       <p class="hero-note">courses below are sold direct. DM to buy — no checkout maze, no upsell spam.</p>
+      <p class="hero-note" style="margin-top:8px">1k on instagram. site live. courses rebuilt properly. still just getting started.</p>
     </section>
 
     <!-- 1b. THE PUSH — one short inspirational paragraph, no quotes -->
@@ -325,7 +339,7 @@
           </ul>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$8</span><span class="price-was">$15</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$8</span><span class="price-was">$15</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $8</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -343,7 +357,7 @@
           </ul>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$19</span><span class="price-was">$29</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$19</span><span class="price-was">$29</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $19</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -361,7 +375,7 @@
           </ul>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$39</span><span class="price-was">$59</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$39</span><span class="price-was">$59</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $39</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -379,7 +393,7 @@
           </ul>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$79</span><span class="price-was">$129</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$79</span><span class="price-was">$129</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $79</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -398,7 +412,7 @@
           <p class="product-desc" style="margin-top:10px;font-size:14px">Templates Pack: habit tracker, daily planner, content calendar, weekly review.</p>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$149</span><span class="price-was">$229</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$149</span><span class="price-was">$229</span></div>
           <p class="price-note">launch price — all 4 + Templates Pack in one file</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $149</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -416,7 +430,7 @@
           </ul>
         </div>
         <div class="product-side">
-          <div class="price-row"><span class="price-now">$250</span><span class="price-was">$399</span></div>
+          <div class="price-row"><span class="price-now rainbow-text">$250</span><span class="price-was">$399</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $250</a>
           <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
@@ -478,7 +492,7 @@
 
   <footer>
     <div class="footer-inner">
-      <p>© bzyy0t — documenting the process.</p>
+      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
       <div class="footer-links">
         <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
         <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
