@@ -2,7 +2,7 @@
    shell: cache-first (app loads offline, updates in background)
    data.json: network-first (fresh numbers land as soon as they're pushed) */
 
-const VERSION = "bzyy-hub-v1";
+const VERSION = "bzyy0t-hub-v2";
 const SHELL = [
   "./",
   "./index.html",
