@@ -1,660 +1,660 @@
 {
- "brand": {
-  "discord_invite": "https://discord.gg/SCJSWvHR55",
-  "instagram": "https://www.instagram.com/bzyy0t/",
-  "instagram_handle": "@bzyy0t",
-  "name": "bzyy0t",
-  "positioning": "perspective / discipline / daily mindset — faceless content growth",
-  "revenue_to_date_usd": 0,
-  "sales_to_date": 0,
-  "site": "https://bzyy0t.lol",
-  "tagline": "building from the ground up.",
-  "voice": "direct, lowercase, no guru talk, no hype, no guarantees"
- },
- "changelog": [
-  {
-   "date": "2026-11-28",
-   "text": "stripe checkout live: 6 payment links wired into bzyy0t.lol, delivery pages up, buyer files in the private vault repo. payouts unpause once cody finishes the photo ID check in the stripe app."
+  "brand": {
+    "discord_invite": "https://discord.gg/SCJSWvHR55",
+    "instagram": "https://www.instagram.com/bzyy0t/",
+    "instagram_handle": "@bzyy0t",
+    "name": "bzyy0t",
+    "positioning": "perspective / discipline / daily mindset — faceless content growth",
+    "revenue_to_date_usd": 0,
+    "sales_to_date": 0,
+    "site": "https://bzyy0t.lol",
+    "tagline": "building from the ground up.",
+    "voice": "direct, lowercase, no guru talk, no hype, no guarantees"
   },
-  {
-   "date": "2026-11-28",
-   "text": "courses expanded — deeper PDFs + more audio in every tier; inner circle gained the 12-month roadmap tracker + a second exclusive debrief."
+  "changelog": [
+    {
+      "date": "2026-11-28",
+      "text": "stripe checkout live: 6 payment links wired into bzyy0t.lol, delivery pages up, buyer files in the private vault repo. payouts unpause once cody finishes the photo ID check in the stripe app."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "courses expanded — deeper PDFs + more audio in every tier; inner circle gained the 12-month roadmap tracker + a second exclusive debrief."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "stick-figure v2 tests rejected on quality — the drawn-animation lane is closed. classic gameplay + satisfying formats stay the standard."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "command center (this hub) built — pwa + android wrapper."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "checkout switched to stripe — pending activation. hub + tracker data files merged into one canonical data.json."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Stripe checkout activation pack written (activation pending Cody). Master tracker restructured to Cody's tab spec; app/data.json created as the PWA source of truth."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "tiktok parked by cody after a 15-post test showed 0 views. stick-figure shorts v1 deleted at cody's order — v2 rebuilt, pending his review."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "longform 4 live on wild story vault."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "wsv shorts 49–58 live. cash vault shorts 12–21 live."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "courses rebuilt — formatting fixed, audio added to every paid tier (26 tracks), zips + faqs refreshed in discord. bzyy0t discord server live."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "bzyy0t.lol live — sidebar layout, separate tips page, ask-me form, free pack live. https verified."
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Instagram @bzyy0t at 1,002 followers (profile read); Wild Story Vault at 1,639 subscribers (Studio read)."
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Cash Vault Stories and AITA Vault channels created; vault Discord expanded to cover all three channels."
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Wild Story Vault rebrand live on YouTube; faceless story-content business started."
+    }
+  ],
+  "checklist": [
+    "wake",
+    "train",
+    "deep work",
+    "post",
+    "review"
+  ],
+  "links": [
+    {
+      "group": "store",
+      "id": "website",
+      "label": "bzyy0t.lol — the site + store",
+      "status": "live",
+      "url": "https://bzyy0t.lol"
+    },
+    {
+      "group": "store",
+      "id": "free_pdf",
+      "label": "free starter pack (pdf)",
+      "status": "live",
+      "url": "https://bzyy0t.lol/free-starter-pack.pdf"
+    },
+    {
+      "group": "store",
+      "id": "tips_page",
+      "label": "free game — tips page",
+      "status": "live",
+      "url": "https://bzyy0t.lol/tips.html"
+    },
+    {
+      "group": "store",
+      "id": "hub",
+      "label": "this hub",
+      "status": "live",
+      "url": "https://bzyy0t.lol/hub/"
+    },
+    {
+      "group": "social",
+      "id": "instagram",
+      "label": "instagram — @bzyy0t",
+      "status": "live",
+      "url": "https://instagram.com/bzyy0t"
+    },
+    {
+      "group": "social",
+      "id": "discord_brand",
+      "label": "bzyy0t discord",
+      "status": "live",
+      "url": "https://discord.gg/SCJSWvHR55"
+    },
+    {
+      "channel_id": "UCKdZtiQNJhZWQVYw8fzN4HA",
+      "group": "channels",
+      "id": "youtube_wsv",
+      "label": "wild story vault — youtube",
+      "status": "live",
+      "url": "https://youtube.com/@wildreadsvault"
+    },
+    {
+      "channel_id": "UCWmlc7yblICTzkEVtS_mzBw",
+      "group": "channels",
+      "id": "youtube_cvs",
+      "label": "cash vault stories — youtube",
+      "status": "live",
+      "url": "https://youtube.com/@cashvaultstories"
+    },
+    {
+      "channel_id": "UCTOajhNZchAUNv5o9Kkpmsg",
+      "group": "channels",
+      "id": "youtube_aita",
+      "label": "aita vault — youtube",
+      "status": "live",
+      "url": "https://youtube.com/@aitavaultstories"
+    },
+    {
+      "group": "channels",
+      "id": "discord_vault",
+      "label": "vault discord (all 3 channels)",
+      "status": "live",
+      "url": "https://discord.gg/Usn8PRFPgp"
+    },
+    {
+      "group": "backend",
+      "id": "github_repo",
+      "label": "github — site repo",
+      "status": "live",
+      "url": "https://github.com/bzyy0t/bzyy0t.github.io"
+    },
+    {
+      "group": "backend",
+      "id": "web3forms",
+      "label": "web3forms — ask-form dashboard",
+      "status": "live",
+      "url": "https://app.web3forms.com/dashboard"
+    },
+    {
+      "group": "channels",
+      "id": "tiktok",
+      "label": "wild story vault — tiktok (parked)",
+      "status": "parked",
+      "url": "https://www.tiktok.com/@robloxcorp32"
+    },
+    {
+      "group": "pending",
+      "id": "stripe",
+      "label": "Stripe dashboard",
+      "status": "pending_activation",
+      "url": "https://dashboard.stripe.com"
+    }
+  ],
+  "meta": {
+    "brand": "bzyy0t",
+    "generated": "2026-11-28",
+    "note": "Single source of truth for the bzyy0t command-center PWA. Mirrors files/bzyy0t-master-tracker.xlsx. Only verified facts — no invented metrics. Merged 2026-11-28 with the hub render schema — this file is canonical.",
+    "version": 2
   },
-  {
-   "date": "2026-11-28",
-   "text": "stick-figure v2 tests rejected on quality — the drawn-animation lane is closed. classic gameplay + satisfying formats stay the standard."
+  "pending": [
+    {
+      "item": "Approve bzyy@muse.ai mailbox",
+      "notes": "Creates the Muse Mail mailbox so site-question answers can be emailed back automatically (the !send flow).",
+      "owner": "Cody",
+      "status": "Pending — one tap"
+    },
+    {
+      "item": "Approve Gmail sign-in for the questions watcher",
+      "notes": "The site-questions watcher's scheduled runs are blocked on a Google sign-in approval. Approving one live request covers later runs.",
+      "owner": "Cody",
+      "status": "Pending — one tap"
+    },
+    {
+      "item": "Stripe activation",
+      "notes": "Create Stripe account + verify identity + connect bank (his-only steps; no $100 payout minimum). Products + Payment Links can then be created in his dashboard. Full steps: files/checkout/ACTIVATION-CHECKLIST.md. Then send the 6 payment links for site wiring.",
+      "owner": "Cody",
+      "status": "Pending"
+    },
+    {
+      "item": "Listen-check the course audio voice",
+      "notes": "All 26 tracks are technically verified; only Cody can judge if the voice fits the brand before buyers hear it.",
+      "owner": "Cody",
+      "status": "Pending"
+    },
+    {
+      "item": "Decide: Templates Pack standalone post",
+      "notes": "Templates Pack has a standalone post in Discord #owner-files but only sells inside the Bundle / Inner Circle. Keep the post or pull it — Cody's call.",
+      "owner": "Cody",
+      "status": "Pending decision"
+    },
+    {
+      "item": "Review stick-figure Shorts v2 (test)",
+      "notes": "v2 test batch rebuilt after v1 was deleted at his order. Nothing goes public until he approves the style.",
+      "owner": "Cody",
+      "status": "Pending review"
+    },
+    {
+      "item": "Daily tip job",
+      "notes": "Runs daily ~09:26 EST — writes one new tip to bzyy0t.lol/tips.html and posts it to Discord #announcements. First run: Sat 2026-11-28.",
+      "owner": "System",
+      "status": "Active"
+    },
+    {
+      "item": "Site-questions watcher",
+      "notes": "Runs every 30 min. Form → email works (tested end-to-end). Forwarding to #site-questions blocked on the Gmail sign-in approval above; email-back blocked on the mailbox approval above. No real visitor questions received yet (one test submission only).",
+      "owner": "System",
+      "status": "Partially blocked"
+    },
+    {
+      "item": "Nov 28 upload run (vault)",
+      "notes": "Sat 2026-11-28 11:00 AM EST: thumbnail fixes → CVS Shorts 22–31 + special02 v3 → AITA Shorts 01–04.",
+      "owner": "System",
+      "status": "Scheduled"
+    }
+  ],
+  "pipeline": [
+    {
+      "id": "nov28-run",
+      "label": "nov 28 upload run — cvs shorts 22–31 + special02 v3 + aita 01–04 (channel launch)",
+      "status": "queued",
+      "when": "sat nov 28, 11:00 am"
+    },
+    {
+      "id": "thumb-fixes",
+      "label": "thumbnail fixes — cvs 11 + 14–21, wsv 56–58, longform 4",
+      "status": "queued",
+      "when": "sat nov 28, 11:00 am run, step 1"
+    },
+    {
+      "id": "stick-v2",
+      "label": "stick-figure shorts v2 (cash vault test batch)",
+      "status": "dropped",
+      "when": "rejected 2026-11-28 — drawn-animation format closed; 5 unlisted tests awaiting the delete call"
+    },
+    {
+      "id": "special01-v3",
+      "label": "satisfying special01 v3 (lake house)",
+      "status": "held",
+      "when": "built + passed checks — your call when to post"
+    },
+    {
+      "id": "daily-tip",
+      "label": "daily tip — site + discord #announcements",
+      "status": "automated",
+      "when": "daily, ~9:26 am"
+    },
+    {
+      "id": "dm-watch",
+      "label": "dm sales watch — instagram + discord",
+      "status": "automated",
+      "when": "every 12 hours"
+    },
+    {
+      "id": "site-questions",
+      "label": "site questions watcher — bzyy0t.lol ask form → #site-questions",
+      "status": "blocked",
+      "when": "needs your gmail sign-in approval to read submissions"
+    },
+    {
+      "id": "stripe",
+      "label": "stripe checkout activation",
+      "status": "blocked",
+      "when": "needs your account + payout info (~10 min, your step only)"
+    }
+  ],
+  "pipeline_detail": [
+    {
+      "channel": "Cash Vault Stories",
+      "item": "Cash Vault Shorts 22–31",
+      "notes": "Upload after the channel's daily limit reset. Metadata in shorts/megabatch_manifest.json.",
+      "scheduled": "Scheduled: Nov 28, 11:00 AM run",
+      "status": "Queued",
+      "type": "Shorts (classic format)"
+    },
+    {
+      "channel": "Cash Vault Stories",
+      "item": "special02 v3 — diner satisfying special",
+      "notes": "Locked satisfying-specials format. Never upload the v1 file.",
+      "scheduled": "Scheduled: Nov 28, 11:00 AM run",
+      "status": "Queued",
+      "type": "Short (satisfying format)"
+    },
+    {
+      "channel": "AITA Vault",
+      "item": "AITA Shorts 01–04",
+      "notes": "Channel's first videos. Blocked Nov 27 by the new-channel daily cap.",
+      "scheduled": "Scheduled: Nov 28, 11:00 AM run",
+      "status": "Queued",
+      "type": "Shorts (first uploads)"
+    },
+    {
+      "channel": "All vault channels",
+      "item": "Thumbnail fixes — CVS 11 + 14–21, WSV 56–58, Longform 4",
+      "notes": "Custom thumbnails blocked Nov 27 by verification review / daily thumbnail limit.",
+      "scheduled": "Scheduled: Nov 28, 11:00 AM run",
+      "status": "Queued",
+      "type": "Maintenance"
+    },
+    {
+      "channel": "Cash Vault Stories",
+      "item": "Stick-figure Shorts 32–36 v2 (style test)",
+      "notes": "v1 published Nov 27, then deleted at Cody's order (visuals read as AI, scenes off-beat). v2 rebuilt with beat-matched scenes + verified sync. Goes public only if Cody approves.",
+      "scheduled": "Not scheduled",
+      "status": "Built — pending Cody's review",
+      "type": "Shorts (stick-figure test)"
+    },
+    {
+      "channel": "Wild Story Vault",
+      "item": "WSV Shorts 49–58",
+      "notes": "All 10 public. Thumbnails applied on 49–55; 56–58 fixes queued in the Nov 28 run.",
+      "scheduled": "Live Nov 27",
+      "status": "LIVE",
+      "type": "Shorts"
+    },
+    {
+      "channel": "Wild Story Vault",
+      "item": "WSV Longform 4 — Karma Keeps Receipts",
+      "notes": "https://www.youtube.com/watch?v=PxPex0UoI_s — custom thumbnail queued in the Nov 28 run.",
+      "scheduled": "Live Nov 27",
+      "status": "LIVE",
+      "type": "Longform"
+    },
+    {
+      "channel": "Wild Story Vault",
+      "item": "WSV Shorts 1–48 + Longforms 1–3",
+      "notes": "Back catalogue. Special 01 v1 also live (stays public per Cody).",
+      "scheduled": "Live Nov 25–27",
+      "status": "LIVE",
+      "type": "Shorts + longforms"
+    },
+    {
+      "channel": "Cash Vault Stories",
+      "item": "Cash Vault Shorts 1–21",
+      "notes": "Short 9 is the locked quality benchmark for the channel.",
+      "scheduled": "Live Nov 26–27",
+      "status": "LIVE",
+      "type": "Shorts"
+    }
+  ],
+  "rhythm": {
+    "planned": [
+      {
+        "done": false,
+        "id": "rp-cvs",
+        "label": "cash vault 22–31 live"
+      },
+      {
+        "done": false,
+        "id": "rp-aita",
+        "label": "aita vault launched (01–04)"
+      },
+      {
+        "done": false,
+        "id": "rp-special",
+        "label": "special02 v3 live"
+      },
+      {
+        "done": false,
+        "id": "rp-tips",
+        "label": "daily tip every day"
+      }
+    ],
+    "posted": [
+      "wsv shorts 49–58 (nov 27)",
+      "longform 4 — karma keeps receipts (nov 27)",
+      "cash vault shorts 12–21 (nov 27)"
+    ],
+    "weekLabel": "week of nov 24"
   },
-  {
-   "date": "2026-11-28",
-   "text": "command center (this hub) built — pwa + android wrapper."
-  },
-  {
-   "date": "2026-11-28",
-   "text": "checkout switched to stripe — pending activation. hub + tracker data files merged into one canonical data.json."
-  },
-  {
-   "date": "2026-11-28",
-   "text": "Stripe checkout activation pack written (activation pending Cody). Master tracker restructured to Cody's tab spec; app/data.json created as the PWA source of truth."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "tiktok parked by cody after a 15-post test showed 0 views. stick-figure shorts v1 deleted at cody's order — v2 rebuilt, pending his review."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "longform 4 live on wild story vault."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "wsv shorts 49–58 live. cash vault shorts 12–21 live."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "courses rebuilt — formatting fixed, audio added to every paid tier (26 tracks), zips + faqs refreshed in discord. bzyy0t discord server live."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "bzyy0t.lol live — sidebar layout, separate tips page, ask-me form, free pack live. https verified."
-  },
-  {
-   "date": "2026-11-27",
-   "text": "Instagram @bzyy0t at 1,002 followers (profile read); Wild Story Vault at 1,639 subscribers (Studio read)."
-  },
-  {
-   "date": "2026-11-26",
-   "text": "Cash Vault Stories and AITA Vault channels created; vault Discord expanded to cover all three channels."
-  },
-  {
-   "date": "2026-11-25",
-   "text": "Wild Story Vault rebrand live on YouTube; faceless story-content business started."
-  }
- ],
- "checklist": [
-  "wake",
-  "train",
-  "deep work",
-  "post",
-  "review"
- ],
- "links": [
-  {
-   "group": "store",
-   "id": "website",
-   "label": "bzyy0t.lol — the site + store",
-   "status": "live",
-   "url": "https://bzyy0t.lol"
-  },
-  {
-   "group": "store",
-   "id": "free_pdf",
-   "label": "free starter pack (pdf)",
-   "status": "live",
-   "url": "https://bzyy0t.lol/free-starter-pack.pdf"
-  },
-  {
-   "group": "store",
-   "id": "tips_page",
-   "label": "free game — tips page",
-   "status": "live",
-   "url": "https://bzyy0t.lol/tips.html"
-  },
-  {
-   "group": "store",
-   "id": "hub",
-   "label": "this hub",
-   "status": "live",
-   "url": "https://bzyy0t.lol/hub/"
-  },
-  {
-   "group": "social",
-   "id": "instagram",
-   "label": "instagram — @bzyy0t",
-   "status": "live",
-   "url": "https://instagram.com/bzyy0t"
-  },
-  {
-   "group": "social",
-   "id": "discord_brand",
-   "label": "bzyy0t discord",
-   "status": "live",
-   "url": "https://discord.gg/SCJSWvHR55"
-  },
-  {
-   "channel_id": "UCKdZtiQNJhZWQVYw8fzN4HA",
-   "group": "channels",
-   "id": "youtube_wsv",
-   "label": "wild story vault — youtube",
-   "status": "live",
-   "url": "https://youtube.com/@wildreadsvault"
-  },
-  {
-   "channel_id": "UCWmlc7yblICTzkEVtS_mzBw",
-   "group": "channels",
-   "id": "youtube_cvs",
-   "label": "cash vault stories — youtube",
-   "status": "live",
-   "url": "https://youtube.com/@cashvaultstories"
-  },
-  {
-   "channel_id": "UCTOajhNZchAUNv5o9Kkpmsg",
-   "group": "channels",
-   "id": "youtube_aita",
-   "label": "aita vault — youtube",
-   "status": "live",
-   "url": "https://youtube.com/@aitavaultstories"
-  },
-  {
-   "group": "channels",
-   "id": "discord_vault",
-   "label": "vault discord (all 3 channels)",
-   "status": "live",
-   "url": "https://discord.gg/Usn8PRFPgp"
-  },
-  {
-   "group": "backend",
-   "id": "github_repo",
-   "label": "github — site repo",
-   "status": "live",
-   "url": "https://github.com/bzyy0t/bzyy0t.github.io"
-  },
-  {
-   "group": "backend",
-   "id": "web3forms",
-   "label": "web3forms — ask-form dashboard",
-   "status": "live",
-   "url": "https://app.web3forms.com/dashboard"
-  },
-  {
-   "group": "channels",
-   "id": "tiktok",
-   "label": "wild story vault — tiktok (parked)",
-   "status": "parked",
-   "url": "https://www.tiktok.com/@robloxcorp32"
-  },
-  {
-   "group": "pending",
-   "id": "stripe",
-   "label": "Stripe dashboard",
-   "status": "pending_activation",
-   "url": "https://dashboard.stripe.com"
-  }
- ],
- "meta": {
-  "brand": "bzyy0t",
-  "generated": "2026-11-28",
-  "note": "Single source of truth for the bzyy0t command-center PWA. Mirrors files/bzyy0t-master-tracker.xlsx. Only verified facts — no invented metrics. Merged 2026-11-28 with the hub render schema — this file is canonical.",
+  "sales": [],
+  "stats": [
+    {
+      "date": "2026-11-27",
+      "display": "1,002",
+      "editable": true,
+      "id": "ig-followers",
+      "label": "instagram followers",
+      "note": "@bzyy0t"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "1,639",
+      "editable": true,
+      "id": "wsv-subs",
+      "label": "wild story vault subscribers",
+      "note": "youtube"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "58 shorts + 4 longforms",
+      "editable": true,
+      "id": "wsv-videos",
+      "label": "wild story vault videos live",
+      "note": "youtube"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "21",
+      "editable": true,
+      "id": "cvs-shorts",
+      "label": "cash vault shorts live",
+      "note": "youtube"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "0 — launch queued",
+      "editable": true,
+      "id": "aita-videos",
+      "label": "aita vault videos live",
+      "note": "youtube"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "$0 — none yet",
+      "editable": true,
+      "id": "course-sales",
+      "label": "course sales",
+      "note": "stripe pending"
+    },
+    {
+      "date": "2026-11-27",
+      "display": "live",
+      "editable": false,
+      "id": "site-status",
+      "label": "bzyy0t.lol",
+      "note": "github pages + https"
+    }
+  ],
+  "stats_snapshots": [
+    {
+      "channel": "Instagram @bzyy0t",
+      "date": "2026-11-27",
+      "metric": "Followers",
+      "notes": "",
+      "source": "profile read",
+      "value": 1002
+    },
+    {
+      "channel": "YouTube — Wild Story Vault",
+      "date": "2026-11-27",
+      "metric": "Subscribers",
+      "notes": "",
+      "source": "YouTube Studio (owner-log run)",
+      "value": 1639
+    },
+    {
+      "channel": "YouTube — Wild Story Vault",
+      "date": "2026-11-27",
+      "metric": "Views, last 28 days",
+      "notes": "",
+      "source": "YouTube Studio (owner-log run)",
+      "value": 688
+    },
+    {
+      "channel": "YouTube — Wild Story Vault",
+      "date": "2026-11-27",
+      "metric": "Watch hours, last 28 days",
+      "notes": "",
+      "source": "YouTube Studio (owner-log run)",
+      "value": 22.8
+    },
+    {
+      "channel": "Website — bzyy0t.lol",
+      "date": "2026-11-27",
+      "metric": "Status",
+      "notes": "HTTPS verified; tips page + free PDF live.",
+      "source": "browser verification",
+      "value": "live"
+    },
+    {
+      "channel": "TikTok @robloxcorp32",
+      "date": "2026-11-27",
+      "metric": "Views (15 posts)",
+      "notes": "Distribution freeze suspected. Parked by Cody.",
+      "source": "signed-out profile check",
+      "value": 0
+    }
+  ],
+  "tiers": [
+    {
+      "contents": "free-starter-pack.pdf: 3-day discipline starter (fix your morning / one hard thing first / no zero days), 10 faceless hooks + 5 post ideas, daily checklist, 7-day no-zero-days tracker",
+      "delivery": "Instant free download on bzyy0t.lol; pinned in Discord #get-the-courses",
+      "file": "free-starter-pack.pdf",
+      "formats": "PDF",
+      "id": "free-files",
+      "launch_price_usd": 0,
+      "name": "the free files",
+      "price": "$0",
+      "regular_price_usd": null,
+      "was": null
+    },
+    {
+      "contents": "day-one-guide.pdf (10pp, 3-day lock-in: mornings/phone, environment/deep work, review/standard) + day-one-tracker.pdf + 2 MP3s (kickoff 1:18, day-3 bridge 1:27). README + FAQ + license in ZIP",
+      "delivery": "Stripe Payment Link https://buy.stripe.com/14A5kvbCZ6fAdUP0WTeQM06 — instant delivery via bzyy0t.lol/delivery/day-one.html",
+      "file": "day-one-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "day-one",
+      "launch_price_usd": 5,
+      "name": "day one — the 3-day lock-in",
+      "price": "$5",
+      "regular_price_usd": 25,
+      "was": "$25"
+    },
+    {
+      "contents": "3 PDFs (start-today, daily logbook, accountability tracker) + 8 MP3s — kickoff briefing + a daily briefing for all 7 days. README + FAQ in ZIP",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
+      "file": "start-today-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "start-today",
+      "launch_price_usd": 8,
+      "name": "start today — 7-day discipline reset",
+      "price": "$8",
+      "regular_price_usd": 15,
+      "was": "$15"
+    },
+    {
+      "contents": "3 PDFs (mindset files, daily logbook, accountability tracker) + 8 MP3s — one audio lesson per chapter. README + FAQ in ZIP",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
+      "file": "mindset-files-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "mindset-files",
+      "launch_price_usd": 19,
+      "name": "mindset files",
+      "price": "$19",
+      "regular_price_usd": 29,
+      "was": "$29"
+    },
+    {
+      "contents": "5 PDFs (playbook, hook/caption sheets, daily logbook, accountability tracker, money tracker) + 3 MP3s — weekly rhythm, content execution, hooks & captions walkthroughs. README + FAQ in ZIP",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
+      "file": "faceless-growth-playbook-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "faceless-growth-playbook",
+      "launch_price_usd": 39,
+      "name": "faceless growth playbook",
+      "price": "$39",
+      "regular_price_usd": 59,
+      "was": "$59"
+    },
+    {
+      "contents": "6 PDFs (ground up, daily logbook, training log, accountability tracker, nutrition basics, money tracker) + 6 MP3s — one walkthrough per module. README + FAQ in ZIP",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
+      "file": "ground-up-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "ground-up",
+      "launch_price_usd": 79,
+      "name": "ground up — the full system",
+      "price": "$79",
+      "regular_price_usd": 129,
+      "was": "$129"
+    },
+    {
+      "contents": "3 PDFs (templates pack — habit tracker, daily grind planner, content calendar, weekly review sheet — daily logbook, accountability tracker). No audio. Bundle-only: ships inside Bundle + Inner Circle",
+      "delivery": "Included in Everything Bundle + Inner Circle ZIPs; standalone ZIP held in Discord #owner-files",
+      "file": "templates-pack-BUYER.zip",
+      "formats": "PDF (printable)",
+      "id": "templates-pack",
+      "launch_price_usd": null,
+      "name": "templates pack",
+      "price": "in bundle",
+      "regular_price_usd": null,
+      "was": null
+    },
+    {
+      "contents": "Day One + Start Today + Mindset Files + Faceless Growth Playbook + Ground Up + Templates Pack + full audio pack (13 PDFs, 27 MP3s)",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
+      "file": "everything-bundle-BUYER.zip",
+      "formats": "PDF + MP3 audio",
+      "id": "everything-bundle",
+      "launch_price_usd": 149,
+      "name": "everything bundle",
+      "price": "$149",
+      "regular_price_usd": 229,
+      "was": "$229"
+    },
+    {
+      "contents": "Everything Bundle (Day One included) + 12 months of future drops + private channel + priority DMs + IC roadmap + 2 exclusive debriefs (15 PDFs, 29 MP3s)",
+      "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then. Channel role added by Cody after sale",
+      "file": "inner-circle-BUYER.zip",
+      "formats": "PDF + MP3 audio + access",
+      "id": "inner-circle",
+      "launch_price_usd": 250,
+      "name": "inner circle",
+      "price": "$250",
+      "regular_price_usd": 399,
+      "was": "$399"
+    },
+    {
+      "contents": "Membership: private #insiders Discord channel, 1 exclusive drop/month (PDF + audio), early access to new releases. Role granted via #support ticket with payment email, within 24h",
+      "delivery": "Stripe subscription https://buy.stripe.com/aFa7sD7mJbzUdUP9tpeQM07 — access steps via bzyy0t.lol/delivery/insider.html",
+      "file": null,
+      "formats": "Discord membership",
+      "id": "insider",
+      "launch_price_usd": 12,
+      "name": "insider — monthly",
+      "price": "$12/mo",
+      "regular_price_usd": 20,
+      "was": "$20"
+    },
+    {
+      "contents": "The library, unlocked monthly: month 1 Day One + Start Today + Templates Pack, month 2 Mindset Files, month 3 Playbook, month 4 Ground Up (full shelf) + Insiders channel + every new drop included",
+      "delivery": "Stripe subscription https://buy.stripe.com/8x2dR1gXjeM65oj6hdeQM08 — access steps via bzyy0t.lol/delivery/all-access.html",
+      "file": null,
+      "formats": "Discord membership",
+      "id": "all-access",
+      "launch_price_usd": 29,
+      "name": "all access pass — monthly",
+      "price": "$35/mo",
+      "regular_price_usd": 49,
+      "was": "$59"
+    }
+  ],
+  "tips": [
+    {
+      "date": "2026-11-27",
+      "summary": "One thing done beats a perfect plan. A zero day is the only real loss.",
+      "title": "no zero days"
+    },
+    {
+      "date": "2026-11-27",
+      "summary": "Ready is a feeling that shows up after you start, not before.",
+      "title": "post before you feel ready"
+    },
+    {
+      "date": "2026-11-27",
+      "summary": "Pick one number that matters and watch it daily — what gets tracked gets fixed.",
+      "title": "track one number"
+    }
+  ],
+  "updated": "2026-11-28",
   "version": 2
- },
- "pending": [
-  {
-   "item": "Approve bzyy@muse.ai mailbox",
-   "notes": "Creates the Muse Mail mailbox so site-question answers can be emailed back automatically (the !send flow).",
-   "owner": "Cody",
-   "status": "Pending — one tap"
-  },
-  {
-   "item": "Approve Gmail sign-in for the questions watcher",
-   "notes": "The site-questions watcher's scheduled runs are blocked on a Google sign-in approval. Approving one live request covers later runs.",
-   "owner": "Cody",
-   "status": "Pending — one tap"
-  },
-  {
-   "item": "Stripe activation",
-   "notes": "Create Stripe account + verify identity + connect bank (his-only steps; no $100 payout minimum). Products + Payment Links can then be created in his dashboard. Full steps: files/checkout/ACTIVATION-CHECKLIST.md. Then send the 6 payment links for site wiring.",
-   "owner": "Cody",
-   "status": "Pending"
-  },
-  {
-   "item": "Listen-check the course audio voice",
-   "notes": "All 26 tracks are technically verified; only Cody can judge if the voice fits the brand before buyers hear it.",
-   "owner": "Cody",
-   "status": "Pending"
-  },
-  {
-   "item": "Decide: Templates Pack standalone post",
-   "notes": "Templates Pack has a standalone post in Discord #owner-files but only sells inside the Bundle / Inner Circle. Keep the post or pull it — Cody's call.",
-   "owner": "Cody",
-   "status": "Pending decision"
-  },
-  {
-   "item": "Review stick-figure Shorts v2 (test)",
-   "notes": "v2 test batch rebuilt after v1 was deleted at his order. Nothing goes public until he approves the style.",
-   "owner": "Cody",
-   "status": "Pending review"
-  },
-  {
-   "item": "Daily tip job",
-   "notes": "Runs daily ~09:26 EST — writes one new tip to bzyy0t.lol/tips.html and posts it to Discord #announcements. First run: Sat 2026-11-28.",
-   "owner": "System",
-   "status": "Active"
-  },
-  {
-   "item": "Site-questions watcher",
-   "notes": "Runs every 30 min. Form → email works (tested end-to-end). Forwarding to #site-questions blocked on the Gmail sign-in approval above; email-back blocked on the mailbox approval above. No real visitor questions received yet (one test submission only).",
-   "owner": "System",
-   "status": "Partially blocked"
-  },
-  {
-   "item": "Nov 28 upload run (vault)",
-   "notes": "Sat 2026-11-28 11:00 AM EST: thumbnail fixes → CVS Shorts 22–31 + special02 v3 → AITA Shorts 01–04.",
-   "owner": "System",
-   "status": "Scheduled"
-  }
- ],
- "pipeline": [
-  {
-   "id": "nov28-run",
-   "label": "nov 28 upload run — cvs shorts 22–31 + special02 v3 + aita 01–04 (channel launch)",
-   "status": "queued",
-   "when": "sat nov 28, 11:00 am"
-  },
-  {
-   "id": "thumb-fixes",
-   "label": "thumbnail fixes — cvs 11 + 14–21, wsv 56–58, longform 4",
-   "status": "queued",
-   "when": "sat nov 28, 11:00 am run, step 1"
-  },
-  {
-   "id": "stick-v2",
-   "label": "stick-figure shorts v2 (cash vault test batch)",
-   "status": "dropped",
-   "when": "rejected 2026-11-28 — drawn-animation format closed; 5 unlisted tests awaiting the delete call"
-  },
-  {
-   "id": "special01-v3",
-   "label": "satisfying special01 v3 (lake house)",
-   "status": "held",
-   "when": "built + passed checks — your call when to post"
-  },
-  {
-   "id": "daily-tip",
-   "label": "daily tip — site + discord #announcements",
-   "status": "automated",
-   "when": "daily, ~9:26 am"
-  },
-  {
-   "id": "dm-watch",
-   "label": "dm sales watch — instagram + discord",
-   "status": "automated",
-   "when": "every 12 hours"
-  },
-  {
-   "id": "site-questions",
-   "label": "site questions watcher — bzyy0t.lol ask form → #site-questions",
-   "status": "blocked",
-   "when": "needs your gmail sign-in approval to read submissions"
-  },
-  {
-   "id": "stripe",
-   "label": "stripe checkout activation",
-   "status": "blocked",
-   "when": "needs your account + payout info (~10 min, your step only)"
-  }
- ],
- "pipeline_detail": [
-  {
-   "channel": "Cash Vault Stories",
-   "item": "Cash Vault Shorts 22–31",
-   "notes": "Upload after the channel's daily limit reset. Metadata in shorts/megabatch_manifest.json.",
-   "scheduled": "Scheduled: Nov 28, 11:00 AM run",
-   "status": "Queued",
-   "type": "Shorts (classic format)"
-  },
-  {
-   "channel": "Cash Vault Stories",
-   "item": "special02 v3 — diner satisfying special",
-   "notes": "Locked satisfying-specials format. Never upload the v1 file.",
-   "scheduled": "Scheduled: Nov 28, 11:00 AM run",
-   "status": "Queued",
-   "type": "Short (satisfying format)"
-  },
-  {
-   "channel": "AITA Vault",
-   "item": "AITA Shorts 01–04",
-   "notes": "Channel's first videos. Blocked Nov 27 by the new-channel daily cap.",
-   "scheduled": "Scheduled: Nov 28, 11:00 AM run",
-   "status": "Queued",
-   "type": "Shorts (first uploads)"
-  },
-  {
-   "channel": "All vault channels",
-   "item": "Thumbnail fixes — CVS 11 + 14–21, WSV 56–58, Longform 4",
-   "notes": "Custom thumbnails blocked Nov 27 by verification review / daily thumbnail limit.",
-   "scheduled": "Scheduled: Nov 28, 11:00 AM run",
-   "status": "Queued",
-   "type": "Maintenance"
-  },
-  {
-   "channel": "Cash Vault Stories",
-   "item": "Stick-figure Shorts 32–36 v2 (style test)",
-   "notes": "v1 published Nov 27, then deleted at Cody's order (visuals read as AI, scenes off-beat). v2 rebuilt with beat-matched scenes + verified sync. Goes public only if Cody approves.",
-   "scheduled": "Not scheduled",
-   "status": "Built — pending Cody's review",
-   "type": "Shorts (stick-figure test)"
-  },
-  {
-   "channel": "Wild Story Vault",
-   "item": "WSV Shorts 49–58",
-   "notes": "All 10 public. Thumbnails applied on 49–55; 56–58 fixes queued in the Nov 28 run.",
-   "scheduled": "Live Nov 27",
-   "status": "LIVE",
-   "type": "Shorts"
-  },
-  {
-   "channel": "Wild Story Vault",
-   "item": "WSV Longform 4 — Karma Keeps Receipts",
-   "notes": "https://www.youtube.com/watch?v=PxPex0UoI_s — custom thumbnail queued in the Nov 28 run.",
-   "scheduled": "Live Nov 27",
-   "status": "LIVE",
-   "type": "Longform"
-  },
-  {
-   "channel": "Wild Story Vault",
-   "item": "WSV Shorts 1–48 + Longforms 1–3",
-   "notes": "Back catalogue. Special 01 v1 also live (stays public per Cody).",
-   "scheduled": "Live Nov 25–27",
-   "status": "LIVE",
-   "type": "Shorts + longforms"
-  },
-  {
-   "channel": "Cash Vault Stories",
-   "item": "Cash Vault Shorts 1–21",
-   "notes": "Short 9 is the locked quality benchmark for the channel.",
-   "scheduled": "Live Nov 26–27",
-   "status": "LIVE",
-   "type": "Shorts"
-  }
- ],
- "rhythm": {
-  "planned": [
-   {
-    "done": false,
-    "id": "rp-cvs",
-    "label": "cash vault 22–31 live"
-   },
-   {
-    "done": false,
-    "id": "rp-aita",
-    "label": "aita vault launched (01–04)"
-   },
-   {
-    "done": false,
-    "id": "rp-special",
-    "label": "special02 v3 live"
-   },
-   {
-    "done": false,
-    "id": "rp-tips",
-    "label": "daily tip every day"
-   }
-  ],
-  "posted": [
-   "wsv shorts 49–58 (nov 27)",
-   "longform 4 — karma keeps receipts (nov 27)",
-   "cash vault shorts 12–21 (nov 27)"
-  ],
-  "weekLabel": "week of nov 24"
- },
- "sales": [],
- "stats": [
-  {
-   "date": "2026-11-27",
-   "display": "1,002",
-   "editable": true,
-   "id": "ig-followers",
-   "label": "instagram followers",
-   "note": "@bzyy0t"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "1,639",
-   "editable": true,
-   "id": "wsv-subs",
-   "label": "wild story vault subscribers",
-   "note": "youtube"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "58 shorts + 4 longforms",
-   "editable": true,
-   "id": "wsv-videos",
-   "label": "wild story vault videos live",
-   "note": "youtube"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "21",
-   "editable": true,
-   "id": "cvs-shorts",
-   "label": "cash vault shorts live",
-   "note": "youtube"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "0 — launch queued",
-   "editable": true,
-   "id": "aita-videos",
-   "label": "aita vault videos live",
-   "note": "youtube"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "$0 — none yet",
-   "editable": true,
-   "id": "course-sales",
-   "label": "course sales",
-   "note": "stripe pending"
-  },
-  {
-   "date": "2026-11-27",
-   "display": "live",
-   "editable": false,
-   "id": "site-status",
-   "label": "bzyy0t.lol",
-   "note": "github pages + https"
-  }
- ],
- "stats_snapshots": [
-  {
-   "channel": "Instagram @bzyy0t",
-   "date": "2026-11-27",
-   "metric": "Followers",
-   "notes": "",
-   "source": "profile read",
-   "value": 1002
-  },
-  {
-   "channel": "YouTube — Wild Story Vault",
-   "date": "2026-11-27",
-   "metric": "Subscribers",
-   "notes": "",
-   "source": "YouTube Studio (owner-log run)",
-   "value": 1639
-  },
-  {
-   "channel": "YouTube — Wild Story Vault",
-   "date": "2026-11-27",
-   "metric": "Views, last 28 days",
-   "notes": "",
-   "source": "YouTube Studio (owner-log run)",
-   "value": 688
-  },
-  {
-   "channel": "YouTube — Wild Story Vault",
-   "date": "2026-11-27",
-   "metric": "Watch hours, last 28 days",
-   "notes": "",
-   "source": "YouTube Studio (owner-log run)",
-   "value": 22.8
-  },
-  {
-   "channel": "Website — bzyy0t.lol",
-   "date": "2026-11-27",
-   "metric": "Status",
-   "notes": "HTTPS verified; tips page + free PDF live.",
-   "source": "browser verification",
-   "value": "live"
-  },
-  {
-   "channel": "TikTok @robloxcorp32",
-   "date": "2026-11-27",
-   "metric": "Views (15 posts)",
-   "notes": "Distribution freeze suspected. Parked by Cody.",
-   "source": "signed-out profile check",
-   "value": 0
-  }
- ],
- "tiers": [
-  {
-   "contents": "free-starter-pack.pdf: 3-day discipline starter (fix your morning / one hard thing first / no zero days), 10 faceless hooks + 5 post ideas, daily checklist, 7-day no-zero-days tracker",
-   "delivery": "Instant free download on bzyy0t.lol; pinned in Discord #get-the-courses",
-   "file": "free-starter-pack.pdf",
-   "formats": "PDF",
-   "id": "free-files",
-   "launch_price_usd": 0,
-   "name": "the free files",
-   "price": "$0",
-   "regular_price_usd": null,
-   "was": null
-  },
-  {
-   "contents": "day-one-guide.pdf (10pp, 3-day lock-in: mornings/phone, environment/deep work, review/standard) + day-one-tracker.pdf + 2 MP3s (kickoff 1:18, day-3 bridge 1:27). README + FAQ + license in ZIP",
-   "delivery": "Stripe Payment Link https://buy.stripe.com/14A5kvbCZ6fAdUP0WTeQM06 — instant delivery via bzyy0t.lol/delivery/day-one.html",
-   "file": "day-one-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "day-one",
-   "launch_price_usd": 5,
-   "name": "day one — the 3-day lock-in",
-   "price": "$5",
-   "regular_price_usd": 25,
-   "was": "$25"
-  },
-  {
-   "contents": "3 PDFs (start-today, daily logbook, accountability tracker) + 8 MP3s — kickoff briefing + a daily briefing for all 7 days. README + FAQ in ZIP",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
-   "file": "start-today-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "start-today",
-   "launch_price_usd": 8,
-   "name": "start today — 7-day discipline reset",
-   "price": "$8",
-   "regular_price_usd": 15,
-   "was": "$15"
-  },
-  {
-   "contents": "3 PDFs (mindset files, daily logbook, accountability tracker) + 8 MP3s — one audio lesson per chapter. README + FAQ in ZIP",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
-   "file": "mindset-files-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "mindset-files",
-   "launch_price_usd": 19,
-   "name": "mindset files",
-   "price": "$19",
-   "regular_price_usd": 29,
-   "was": "$29"
-  },
-  {
-   "contents": "5 PDFs (playbook, hook/caption sheets, daily logbook, accountability tracker, money tracker) + 3 MP3s — weekly rhythm, content execution, hooks & captions walkthroughs. README + FAQ in ZIP",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
-   "file": "faceless-growth-playbook-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "faceless-growth-playbook",
-   "launch_price_usd": 39,
-   "name": "faceless growth playbook",
-   "price": "$39",
-   "regular_price_usd": 59,
-   "was": "$59"
-  },
-  {
-   "contents": "6 PDFs (ground up, daily logbook, training log, accountability tracker, nutrition basics, money tracker) + 6 MP3s — one walkthrough per module. README + FAQ in ZIP",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
-   "file": "ground-up-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "ground-up",
-   "launch_price_usd": 79,
-   "name": "ground up — the full system",
-   "price": "$79",
-   "regular_price_usd": 129,
-   "was": "$129"
-  },
-  {
-   "contents": "3 PDFs (templates pack — habit tracker, daily grind planner, content calendar, weekly review sheet — daily logbook, accountability tracker). No audio. Bundle-only: ships inside Bundle + Inner Circle",
-   "delivery": "Included in Everything Bundle + Inner Circle ZIPs; standalone ZIP held in Discord #owner-files",
-   "file": "templates-pack-BUYER.zip",
-   "formats": "PDF (printable)",
-   "id": "templates-pack",
-   "launch_price_usd": null,
-   "name": "templates pack",
-   "price": "in bundle",
-   "regular_price_usd": null,
-   "was": null
-  },
-  {
-   "contents": "11 PDFs (all four courses, templates pack, hook/caption sheets, all five tools) + 25 MP3s — the full audio pack, organised by tier. README + FAQ in ZIP",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then",
-   "file": "everything-bundle-BUYER.zip",
-   "formats": "PDF + MP3 audio",
-   "id": "everything-bundle",
-   "launch_price_usd": 149,
-   "name": "everything bundle",
-   "price": "$149",
-   "regular_price_usd": 229,
-   "was": "$229"
-  },
-  {
-   "contents": "13 PDFs (everything in the bundle + inner circle guide + 12-month roadmap tracker) + 27 MP3s (full 25-track pack + 2 inner-circle-only debriefs) + INNER-CIRCLE.txt. Plus: 12 months of new drops, private #inner-circle channel, priority DM replies",
-   "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then. Channel role added by Cody after sale",
-   "file": "inner-circle-BUYER.zip",
-   "formats": "PDF + MP3 audio + access",
-   "id": "inner-circle",
-   "launch_price_usd": 250,
-   "name": "inner circle",
-   "price": "$250",
-   "regular_price_usd": 399,
-   "was": "$399"
-  },
-  {
-   "contents": "Membership: private #insiders Discord channel, 1 exclusive drop/month (PDF + audio), early access to new releases. Role granted via #support ticket with payment email, within 24h",
-   "delivery": "Stripe subscription https://buy.stripe.com/aFa7sD7mJbzUdUP9tpeQM07 — access steps via bzyy0t.lol/delivery/insider.html",
-   "file": null,
-   "formats": "Discord membership",
-   "id": "insider",
-   "launch_price_usd": 12,
-   "name": "insider — monthly",
-   "price": "$12/mo",
-   "regular_price_usd": 20,
-   "was": "$20"
-  },
-  {
-   "contents": "Membership: ALL courses unlocked while subscribed (Start Today, Mindset Files, Playbook, Ground Up, Templates Pack) via private #all-access channel + #insiders + every new drop included. Role granted via #support ticket with payment email, within 24h",
-   "delivery": "Stripe subscription https://buy.stripe.com/8x2dR1gXjeM65oj6hdeQM08 — access steps via bzyy0t.lol/delivery/all-access.html",
-   "file": null,
-   "formats": "Discord membership",
-   "id": "all-access",
-   "launch_price_usd": 29,
-   "name": "all access pass — monthly",
-   "price": "$29/mo",
-   "regular_price_usd": 49,
-   "was": "$49"
-  }
- ],
- "tips": [
-  {
-   "date": "2026-11-27",
-   "summary": "One thing done beats a perfect plan. A zero day is the only real loss.",
-   "title": "no zero days"
-  },
-  {
-   "date": "2026-11-27",
-   "summary": "Ready is a feeling that shows up after you start, not before.",
-   "title": "post before you feel ready"
-  },
-  {
-   "date": "2026-11-27",
-   "summary": "Pick one number that matters and watch it daily — what gets tracked gets fixed.",
-   "title": "track one number"
-  }
- ],
- "updated": "2026-11-28",
- "version": 2
 }
