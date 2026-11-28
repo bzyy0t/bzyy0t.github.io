@@ -14,6 +14,14 @@
   "changelog": [
     {
       "date": "2026-11-28",
+      "text": "courses expanded — deeper PDFs + more audio in every tier; inner circle gained the 12-month roadmap tracker + a second exclusive debrief."
+    },
+    {
+      "date": "2026-11-28",
+      "text": "stick-figure v2 tests rejected on quality — the drawn-animation lane is closed. classic gameplay + satisfying formats stay the standard."
+    },
+    {
+      "date": "2026-11-28",
       "text": "command center (this hub) built — pwa + android wrapper."
     },
     {
@@ -245,8 +253,8 @@
     {
       "id": "stick-v2",
       "label": "stick-figure shorts v2 (cash vault test batch)",
-      "status": "review",
-      "when": "rebuilt — waiting on your verdict before anything goes public"
+      "status": "dropped",
+      "when": "rejected 2026-11-28 — drawn-animation format closed; 5 unlisted tests awaiting the delete call"
     },
     {
       "id": "special01-v3",
@@ -578,7 +586,7 @@
       "was": "$229"
     },
     {
-      "contents": "12 PDFs (everything in the bundle + inner circle guide) + 26 MP3s (full 25-track pack + inner-circle-only long game debrief) + INNER-CIRCLE.txt. Plus: 12 months of new drops, private #inner-circle channel, priority DM replies",
+      "contents": "13 PDFs (everything in the bundle + inner circle guide + 12-month roadmap tracker) + 27 MP3s (full 25-track pack + 2 inner-circle-only debriefs) + INNER-CIRCLE.txt. Plus: 12 months of new drops, private #inner-circle channel, priority DM replies",
       "delivery": "Stripe Payment Link after activation — instant delivery via the tier's bzyy0t.lol delivery page; DM delivery until then. Channel role added by Cody after sale",
       "file": "inner-circle-BUYER.zip",
       "formats": "PDF + MP3 audio + access",
