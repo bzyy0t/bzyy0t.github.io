@@ -518,6 +518,15 @@
       "was": null
     },
     {
+      "id": "just-start",
+      "name": "JUST START — The $1 First Day",
+      "price": "$1",
+      "was": "$5",
+      "contents": "One day fully scripted: night-before setup + hour-by-hour blueprint + 5 non-negotiables + sideways fixes + printable daily scorecard + kickoff audio (2 PDFs, 1 MP3)",
+      "stripe": "https://buy.stripe.com/cNibIT5eB0Vg5oj6hdeQM09",
+      "delivery": "delivery/just-start.html"
+    },
+    {
       "contents": "day-one-guide.pdf (10pp, 3-day lock-in: mornings/phone, environment/deep work, review/standard) + day-one-tracker.pdf + 2 MP3s (kickoff 1:18, day-3 bridge 1:27). README + FAQ + license in ZIP",
       "delivery": "Stripe Payment Link https://buy.stripe.com/14A5kvbCZ6fAdUP0WTeQM06 — instant delivery via bzyy0t.lol/delivery/day-one.html",
       "file": "day-one-BUYER.zip",
