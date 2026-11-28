@@ -46,11 +46,16 @@
     margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family: ui-sans-system, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
+    overflow-wrap:break-word;
   }
   a{color:inherit}
+  a:focus-visible,button:focus-visible,summary:focus-visible{
+    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
+  }
+  section[id]{scroll-margin-top:24px}
 
   /* sidebar */
   .sidebar{
@@ -65,9 +70,14 @@
   .side-links a{
     text-decoration:none;font-size:14.5px;color:#a3a3a3;
     padding:9px 0;min-height:40px;display:flex;align-items:center;
+    transition:color .15s ease;
   }
   .side-links a:hover{color:#fafafa}
   .side-links a.active{color:#fafafa;font-weight:600}
+  .side-links a.active::before{
+    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
+    margin-right:10px;flex:none;
+  }
   .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
   .main{margin-left:200px}
   .wrap{max-width:920px;margin:0 auto;padding:0 28px}
@@ -191,7 +201,7 @@
   .product-includes li{
     font-size:13px;border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--text-2);background:var(--bg);
   }
-  .product-side{text-align:right;min-width:170px}
+  .product-side{text-align:right;min-width:190px}
   .price-row{display:flex;align-items:baseline;gap:10px;justify-content:flex-end}
   .price-now{font-size:32px;font-weight:800;letter-spacing:-0.04em;line-height:1}
   .price-was{font-size:16px;color:var(--text-3);text-decoration:line-through}
@@ -199,7 +209,7 @@
   .buy-btn{
     margin-top:16px;display:inline-flex;align-items:center;justify-content:center;
     min-height:48px;padding:12px 22px;border-radius:999px;background:var(--btn-bg);
-    text-decoration:none;font-weight:600;font-size:14.5px;width:100%;
+    text-decoration:none;font-weight:600;font-size:14.5px;width:100%;text-align:center;
   }
   @media (prefers-color-scheme: dark){ .buy-btn{color:#0a0a0a} }
   @media (prefers-color-scheme: light){ .buy-btn{color:#fff} }
@@ -225,6 +235,7 @@
   .step b{font-size:28px;letter-spacing:-0.04em;line-height:1}
   .step h4{margin:12px 0 6px;font-size:16px;text-transform:lowercase;letter-spacing:-0.02em}
   .step p{margin:0;color:var(--text-2);font-size:14.5px;line-height:1.6}
+  .steps-note{font-size:13px;color:var(--text-3);margin-top:14px;line-height:1.6}
   @media(max-width:760px){ .steps{grid-template-columns:1fr} }
 
   /* honest */
@@ -259,7 +270,7 @@
   footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
   .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
-  .footer-links{display:flex;gap:8px}
+  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
 
   /* ask */
@@ -287,6 +298,10 @@
   @keyframes rainbow-shift{
     0%{background-position:0% 50%}
     100%{background-position:300% 50%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rainbow-text{animation:none}
+    html{scroll-behavior:auto}
   }
 </style>
 </head>
@@ -317,7 +332,7 @@
         <a class="btn btn-solid" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram — @bzyy0t ↗</a>
         <a class="btn btn-ghost" href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">join the discord</a>
       </div>
-      <p class="hero-note">courses are sold direct, by DM. no checkout maze, no spam after.</p>
+      <p class="hero-note">pay by card, download instantly. no account, no waiting on a DM back, no spam after.</p>
       <p class="hero-note" style="margin-top:8px">1k on instagram. site live. courses rebuilt properly. still just getting started.</p>
     </section>
 
@@ -360,7 +375,7 @@
       </div>
 
       <div class="store-intro">
-        <p><strong>how buying works:</strong> DM <strong>@bzyy0t</strong> on Instagram or Discord. you pay, the file lands in your DMs, you start. no account to make, no platform to log into later.</p>
+        <p><strong>how buying works:</strong> pick a tier, pay by card, your files download right away — PDFs + audio in one hit. no account to make, nothing to log into later. questions before or after? DM <strong>@bzyy0t</strong> — DMs are for support now, not the checkout line.</p>
         <span class="launch-pill">launch prices — for now</span>
       </div>
       <p style="margin:12px 2px 0;font-size:13px;color:var(--text-3)">every paid tier now comes with the audio version too — listen on the go.</p>
@@ -396,8 +411,8 @@
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$8</span><span class="price-was">$15</span></div>
           <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $8</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/bJecMXgXj5bwg2X20XeQM00">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
@@ -414,8 +429,8 @@
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$19</span><span class="price-was">$29</span></div>
           <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $19</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/9B67sDayVgUe7wr495eQM01">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
@@ -432,8 +447,8 @@
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$39</span><span class="price-was">$59</span></div>
           <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $39</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/fZuaEPayV5bw4kfbBxeQM02">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
@@ -450,8 +465,8 @@
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$79</span><span class="price-was">$129</span></div>
           <p class="price-note">launch price</p>
-          <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $79</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <a class="buy-btn" href="https://buy.stripe.com/fZubIT7mJ33o03Z6hdeQM03">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
@@ -468,9 +483,9 @@
         </div>
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$149</span><span class="price-was">$229</span></div>
-          <p class="price-note">launch price — all 4 + Templates Pack in one file</p>
-          <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $149</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <p class="price-note">launch price — all 4 + Templates Pack, one download</p>
+          <a class="buy-btn" href="https://buy.stripe.com/cNifZ9cH347sbMHgVReQM04">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
@@ -481,29 +496,30 @@
           <h3>inner circle</h3>
           <p class="product-desc">everything in the bundle, plus everything i release for the next 12 months — no re-buying. private channel in the discord, priority replies in my DMs. for the ones playing the long game.</p>
           <ul class="product-includes">
-            <li>everything in the Bundle</li><li>every product for next 12 months</li><li>private Inner Circle Discord channel</li><li>priority DM replies</li><li>everything + inner-circle-only audio debriefs</li>
+            <li>everything in the Bundle</li><li>every product for next 12 months</li><li>private Inner Circle Discord channel</li><li>priority DM replies</li><li>inner-circle-only audio debriefs</li>
           </ul>
         </div>
         <div class="product-side">
           <div class="price-row"><span class="price-now rainbow-text">$250</span><span class="price-was">$399</span></div>
           <p class="price-note">launch price</p>
-          <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $250</a>
-          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
+          <a class="buy-btn" href="https://buy.stripe.com/4gMcMXdL7avQ2c7dJFeQM05">buy — instant download</a>
+          <p class="buy-flow">pay by card. files land the second it goes through.</p>
         </div>
       </article>
 
       <div class="bundle-note">
         <p><strong>can't decide?</strong> $8 if you need momentum this week. $79 if you want the whole system in one go. the bundle if you're not planning on stopping.</p>
-        <a class="btn btn-ghost" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener" style="min-height:48px">ask in DMs ↗</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener" style="min-height:48px">questions? DM me ↗</a>
       </div>
 
       <div style="margin-top:40px">
         <div class="section-head" style="margin-bottom:20px"><h2 style="font-size:24px">how it works</h2></div>
         <div class="steps">
-          <div class="step"><b>01</b><h4>dm @bzyy0t</h4><p>send the product name. payment details come back in the same thread.</p></div>
-          <div class="step"><b>02</b><h4>pay &amp; get the file</h4><p>the file lands in your DMs right after. no platform, no login to lose.</p></div>
-          <div class="step"><b>03</b><h4>start today</h4><p>run it. post your progress. that's the method — and the brand.</p></div>
+          <div class="step"><b>01</b><h4>pick your tier</h4><p>start at $8 or go straight to the full system. pick where you actually are — not where you wish you were.</p></div>
+          <div class="step"><b>02</b><h4>pay by card</h4><p>checkout takes a minute. no account to make, no DM back-and-forth to pay.</p></div>
+          <div class="step"><b>03</b><h4>download + start</h4><p>PDFs + audio land instantly in one download. open it, press play, run day 1 today.</p></div>
         </div>
+        <p class="steps-note">paid and stuck — or a question first? DM @bzyy0t on discord or instagram. support lives there, not in a ticket system.</p>
       </div>
     </section>
 
@@ -532,11 +548,11 @@
       <div class="faq">
         <details>
           <summary>how do I buy?</summary>
-          <p>DM @bzyy0t on Instagram or Discord. say which one you want, you get the payment details, the file lands in your DMs after payment. that's it.</p>
+          <p>pick a tier, hit buy, pay by card. your download starts right after payment — PDFs + audio together, in one file. no account, no waiting on a reply. questions before or after you buy? DM @bzyy0t on instagram or discord — that's where support lives.</p>
         </details>
         <details>
           <summary>what format are the courses?</summary>
-          <p>PDFs plus MP3 audio lessons and walkthroughs — read it or listen on the go. everything lands straight in your DMs (instagram or discord) after payment. no account, no platform login.</p>
+          <p>PDFs plus MP3 audio lessons and walkthroughs — read it or listen on the go. you get them as an instant download right after checkout. no account, no platform login.</p>
         </details>
         <details>
           <summary>which one should I start with?</summary>
@@ -557,7 +573,7 @@
     <section class="section" id="ask" style="padding-top:8px">
       <div class="section-head">
         <h2>ask me anything.</h2>
-        <p>question about the grind, the content, or a course — ask it here. i read every one. answers land in the discord and straight back to your email.</p>
+        <p>question about the grind, the content, or a course — ask it here. i read every one. answers land in the discord.</p>
       </div>
       <form id="ask-form" class="ask-form">
         <label>name <span>(optional)</span>
@@ -584,7 +600,7 @@
         <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
       </div>
     </div>
-    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital files delivered by DM after payment.</p>
+    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
   </footer>
 </div>
 </div>
