@@ -46,11 +46,16 @@
     margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family: ui-sans-system, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
+    overflow-wrap:break-word;
   }
   a{color:inherit}
+  a:focus-visible,button:focus-visible,summary:focus-visible{
+    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
+  }
+  section[id]{scroll-margin-top:24px}
 
   /* sidebar */
   .sidebar{
@@ -65,9 +70,14 @@
   .side-links a{
     text-decoration:none;font-size:14.5px;color:#a3a3a3;
     padding:9px 0;min-height:40px;display:flex;align-items:center;
+    transition:color .15s ease;
   }
   .side-links a:hover{color:#fafafa}
   .side-links a.active{color:#fafafa;font-weight:600}
+  .side-links a.active::before{
+    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
+    margin-right:10px;flex:none;
+  }
   .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
   .main{margin-left:200px}
   .wrap{max-width:920px;margin:0 auto;padding:0 28px}
@@ -109,7 +119,7 @@
   footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
   .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
-  .footer-links{display:flex;gap:8px}
+  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
 
   /* rainbow accent — a few pops only, used sparingly */
@@ -123,6 +133,10 @@
   @keyframes rainbow-shift{
     0%{background-position:0% 50%}
     100%{background-position:300% 50%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rainbow-text{animation:none}
+    html{scroll-behavior:auto}
   }
 </style>
 </head>
@@ -150,6 +164,12 @@
         <p>new tip every day. no fluff, no filler — just what's actually working, while it's working.</p>
       </div>
 <!-- TIPS-INSERT-HERE -->
+      <article class="tip">
+        <p class="tip-date">2026-11-28</p>
+        <h3>clean your space first</h3>
+        <p>your desk is your head. if the space is messy, your focus is gone before you even start. you don't need a perfect setup. you need a clear one.</p>
+        <p>today's move: set a timer for 10 minutes. trash out, phone in the other room, one task on the desk and nothing else. what's the one distraction you keep leaving in reach?</p>
+      </article>
       <article class="tip">
         <p class="tip-date">2026-11-27</p>
         <h3>no zero days</h3>
@@ -188,7 +208,7 @@
         <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
       </div>
     </div>
-    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital files delivered by DM after payment.</p>
+    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
   </footer>
 </div>
 </div>
