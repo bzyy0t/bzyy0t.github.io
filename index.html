@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="bzyy0t — building from the ground up. perspective, discipline & daily mindset. courses and systems for faceless growth." />
+<meta name="description" content="bzyy0t — building from the ground up. discipline, mindset, faceless growth. not for everybody." />
 <link rel="icon" href="data:," />
 <title>bzyy0t — building from the ground up.</title>
 <style>
@@ -51,30 +51,38 @@
     line-height:1.5;
   }
   a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-  /* nav */
-  .nav{
-    display:flex;align-items:center;justify-content:space-between;
-    padding:20px 0;border-bottom:1px solid var(--line);
+
+  /* sidebar */
+  .sidebar{
+    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
+    background:#0a0a0a;color:#fafafa;
+    display:flex;flex-direction:column;
+    padding:30px 24px 26px;
   }
-  .logo{font-weight:700;letter-spacing:-0.04em;font-size:20px;text-decoration:none}
-  .nav-links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-  .nav-links a{
-    text-decoration:none;font-size:14px;color:var(--text-2);
-    padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;
+  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
+  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
+  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
+  .side-links a{
+    text-decoration:none;font-size:14.5px;color:#a3a3a3;
+    padding:9px 0;min-height:40px;display:flex;align-items:center;
   }
-  .nav-links a:hover{color:var(--text)}
-  .nav-links a.cta{
-    color:var(--btn-text);background:var(--btn-bg);border-radius:999px;
-    padding:10px 18px;font-weight:600;color:var(--btn-text);
-  }
-  @media (prefers-color-scheme: dark){ .nav-links a.cta{color:#0a0a0a} }
-  @media (prefers-color-scheme: light){ .nav-links a.cta{color:#fff} }
-  @media(max-width:640px){
-    .nav{flex-direction:column;align-items:flex-start;gap:14px;padding:18px 0}
-    .nav-links{width:100%;gap:4px}
-    .nav-links a{padding:10px 10px}
-    .nav-links a.cta{margin-left:auto}
+  .side-links a:hover{color:#fafafa}
+  .side-links a.active{color:#fafafa;font-weight:600}
+  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
+  .main{margin-left:200px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
+  @media(max-width:860px){
+    .sidebar{
+      position:static;width:auto;
+      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
+      padding:16px 20px;
+    }
+    .side-tag{display:none}
+    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
+    .side-links a{padding:8px 8px;min-height:40px}
+    .side-foot{display:none}
+    .main{margin-left:0}
+    .wrap{padding:0 20px}
   }
 
   /* hero */
@@ -109,7 +117,7 @@
   .hero-note{margin-top:18px;font-size:13px;color:var(--text-3)}
   @media(max-width:640px){ .hero{padding:56px 0 40px} }
 
-  /* the push — one short inspirational paragraph where the quotes used to sit. */
+  /* the push — one short paragraph. */
   .push{
     background:var(--text);color:var(--bg);
     padding:44px 36px 48px;margin:8px 0 0;
@@ -128,11 +136,13 @@
     .push{padding:32px 22px 36px;margin-left:-8px;margin-right:-8px}
   }
 
-  /* mindset */
+  /* sections */
   .section{padding:72px 0}
   .section-head{margin-bottom:36px}
   .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
   .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+
+  /* mindset */
   .mindset{
     display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);
   }
@@ -227,6 +237,15 @@
   .honest p + p{margin-top:14px}
   .honest .big{font-size:20px;font-weight:600;opacity:1}
 
+  /* tips teaser */
+  .teaser{border-top:1px solid var(--line-strong);padding:28px 0 4px}
+  .teaser h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
+  .teaser p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+  .teaser a{
+    display:inline-flex;align-items:center;min-height:48px;margin-top:14px;
+    font-size:15px;font-weight:700;text-transform:lowercase;text-underline-offset:4px;
+  }
+
   /* faq */
   .faq{margin-top:8px;border-top:1px solid var(--line)}
   .faq details{border-bottom:1px solid var(--line);padding:6px 0}
@@ -242,12 +261,6 @@
   .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
   .footer-links{display:flex;gap:8px}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
-
-  /* tips */
-  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
-  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
-  .tip .tip-date{font-size:12px;letter-spacing:.12em;color:var(--text-3);font-weight:700;margin-bottom:8px}
-  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
 
   /* ask */
   .ask-form{max-width:560px;display:grid;gap:16px}
@@ -278,74 +291,77 @@
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="nav">
-    <a class="logo" href="#">bzyy0t</a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#mindset">mindset</a>
-      <a href="#store">store</a>
-      <a href="#faq">faq</a>
-      <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram</a>
-      <a class="cta" href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">join the discord</a>
-    </nav>
-  </header>
+<aside class="sidebar">
+  <a class="side-logo" href="index.html">bzyy0t</a>
+  <p class="side-tag">building from the ground up.</p>
+  <nav class="side-links" aria-label="Main">
+    <a href="index.html" class="active">home</a>
+    <a href="index.html#store">the courses</a>
+    <a href="tips.html">free game</a>
+    <a href="index.html#ask">ask me</a>
+    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+  </nav>
+  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
+</aside>
 
+<div class="main">
+<div class="wrap">
   <main>
-    <!-- 1. HERO -->
+    <!-- HERO -->
     <section class="hero">
-      <p class="hero-eyebrow">personal brand — est. from zero</p>
+      <p class="hero-eyebrow">est. from zero — no handouts</p>
       <h1>bzyy0t</h1>
       <p class="hero-tag">building from the <span class="rainbow-text">ground up.</span></p>
-      <p class="hero-sub">perspective, discipline &amp; daily mindset. no guru talk. just systems, real work, and documenting the process — every day.</p>
+      <p class="hero-sub">i work a real job, build on the side, and post the process as it happens. this page is where the systems live. no guru talk — just what i'm actually doing.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram — @bzyy0t ↗</a>
         <a class="btn btn-ghost" href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">join the discord</a>
       </div>
-      <p class="hero-note">courses below are sold direct. DM to buy — no checkout maze, no upsell spam.</p>
+      <p class="hero-note">courses are sold direct, by DM. no checkout maze, no spam after.</p>
       <p class="hero-note" style="margin-top:8px">1k on instagram. site live. courses rebuilt properly. still just getting started.</p>
     </section>
 
-    <!-- 1b. THE PUSH — one short inspirational paragraph, no quotes -->
+    <!-- THE PUSH -->
     <section class="push" aria-label="start today">
-      <p>nobody is coming to save you — and that's the best news you'll ever get. everything you want is on the other side of the days you don't feel like it. the version of you that has it all didn't get lucky. he just refused to stay the raw version. <strong>start today. document the process. let the results introduce you.</strong> everything below is the exact system — pick your level and move.</p>
-      <a href="#store">see the store ↓</a>
+      <p>nobody's coming to save you. that's not bad news — it means it's yours. the days you don't feel like it are the whole game. show up on those, stack enough of them, and the person you're trying to become stops being an idea. <strong>start today. document it. let the work talk.</strong></p>
+      <a href="#store">the courses ↓</a>
     </section>
 
-    <!-- 2. MINDSET -->
+    <!-- MINDSET -->
     <section class="section" id="mindset" style="padding-top:56px">
       <div class="section-head">
         <h2>the mindset</h2>
-        <p>three things. repeated daily. that's the whole foundation.</p>
+        <p>three things. every day. that's the whole foundation — everything else is built on top.</p>
       </div>
       <div class="mindset">
         <article class="mindset-item">
           <span>01</span>
           <h3>perspective</h3>
-          <p>how you see it decides how you move. change the lens before you blame the situation.</p>
+          <p>how you see it decides how you move. fix the lens before you blame the situation.</p>
         </article>
         <article class="mindset-item">
           <span>02</span>
           <h3>discipline</h3>
-          <p>motivation fades. discipline is doing it on the days you don't feel like it.</p>
+          <p>motivation comes and goes. discipline is just doing it on the days it doesn't show up.</p>
         </article>
         <article class="mindset-item">
           <span>03</span>
-          <h3>daily mindset</h3>
-          <p>small decisions, every day, stacked for months. that's how the ground-up build actually happens.</p>
+          <h3>daily</h3>
+          <p>small decisions, stacked for months. nobody sees the stack. they just see the result and call it overnight.</p>
         </article>
       </div>
     </section>
 
-    <!-- 3. STORE -->
+    <!-- STORE -->
     <section class="section" id="store" style="padding-top:16px">
       <div class="section-head">
-        <h2>the store</h2>
-        <p>start where you are. every tier builds on the last — pick the level that matches where you're actually at.</p>
+        <h2>the courses</h2>
+        <p>everything here is earned, not promised. pick where you actually are — not where you wish you were.</p>
       </div>
 
       <div class="store-intro">
-        <p><strong>how buying works:</strong> DM <strong>@bzyy0t</strong> on Instagram or Discord to buy — pay, get the file, start today. You'll get the PDF / files right in the DM after payment. No account to create.</p>
-        <span class="launch-pill">launch pricing — live now</span>
+        <p><strong>how buying works:</strong> DM <strong>@bzyy0t</strong> on Instagram or Discord. you pay, the file lands in your DMs, you start. no account to make, no platform to log into later.</p>
+        <span class="launch-pill">launch prices — for now</span>
       </div>
 
       <!-- free -->
@@ -353,7 +369,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">free — start here</span><span class="badge">free</span></div>
           <h3>the free files</h3>
-          <p class="product-desc">the starter pack. 3-day discipline reset, 10 hooks, daily checklists. no catch, no email needed — just download it and start.</p>
+          <p class="product-desc">the starter pack. a 3-day discipline reset, 10 hooks, and the daily checklists. no email, no catch — take it, run the 3 days, see if the standard fits you.</p>
           <ul class="product-includes">
             <li>3-day discipline reset</li><li>10 hooks</li><li>daily checklists</li>
           </ul>
@@ -371,7 +387,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">start here — $8 entry</span><span class="badge">7 days</span></div>
           <h3>start today <span class="sub">— 7-day discipline reset</span></h3>
-          <p class="product-desc">One focus per day for 7 days. No overwhelm, no 90-day promise — just a clean reset you can actually finish. Built for the person who keeps saying "tomorrow."</p>
+          <p class="product-desc">7 days, one focus a day. no 90-day promise, no overwhelm — a reset you can actually finish. built for the person who keeps saying "tomorrow."</p>
           <ul class="product-includes">
             <li>7 daily focuses</li><li>daily checklists</li><li>habit tracker</li><li>end-of-week review</li>
           </ul>
@@ -380,7 +396,7 @@
           <div class="price-row"><span class="price-now rainbow-text">$8</span><span class="price-was">$15</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $8</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
@@ -389,7 +405,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">mindset — core lessons</span></div>
           <h3>mindset files</h3>
-          <p class="product-desc">Perspective &amp; discipline lessons you can read in one sitting and use the same day. Every lesson ends with a journal action — not just reading, doing.</p>
+          <p class="product-desc">the core lessons on perspective and discipline. read it in one sitting, use it the same day. every lesson ends with something to do — not just something to read.</p>
           <ul class="product-includes">
             <li>perspective lessons</li><li>discipline lessons</li><li>journal action per lesson</li><li>daily mindset prompts</li>
           </ul>
@@ -398,7 +414,7 @@
           <div class="price-row"><span class="price-now rainbow-text">$19</span><span class="price-was">$29</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $19</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
@@ -407,7 +423,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">faceless growth — build in private</span></div>
           <h3>faceless growth playbook</h3>
-          <p class="product-desc">Grow a faceless personal brand from zero — without showing your face and without copying anyone else. The exact system behind this page: real photos, short captions, consistent rhythm.</p>
+          <p class="product-desc">how this page actually grew — no face, no copying anybody. real photos, short captions, the same rhythm every week. the whole system, written down.</p>
           <ul class="product-includes">
             <li>content pillars</li><li>real-photo style guide</li><li>captions system</li><li>stories system</li><li>posting rhythm</li>
           </ul>
@@ -416,7 +432,7 @@
           <div class="price-row"><span class="price-now rainbow-text">$39</span><span class="price-was">$59</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn buy-btn-outline" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $39</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
@@ -425,7 +441,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">flagship — the full system</span><span class="badge badge-fill">most complete</span></div>
           <h3>ground up <span class="sub">— the full system</span></h3>
-          <p class="product-desc">The flagship course. Everything in one place: start with an honest audit of where you are, build discipline systems that hold, lock in a daily mindset, build the faceless brand, make your first income online, and play the 12-month long game instead of chasing quick wins.</p>
+          <p class="product-desc">everything in one place. start with an honest audit of where you are, build discipline that holds when motivation doesn't, lock the daily mindset in, build the faceless brand, make your first money online — and play the 12-month game instead of chasing quick wins.</p>
           <ul class="product-includes">
             <li>the audit</li><li>discipline systems</li><li>daily mindset</li><li>the faceless brand</li><li>first income online</li><li>the 12-month long game</li><li>workbook exercises included</li>
           </ul>
@@ -434,7 +450,7 @@
           <div class="price-row"><span class="price-now rainbow-text">$79</span><span class="price-was">$129</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $79</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
@@ -443,7 +459,7 @@
         <div>
           <div class="product-top"><span class="product-kicker">bundle — everything, one price</span><span class="badge">all-in-one</span></div>
           <h3>everything bundle</h3>
-          <p class="product-desc">All four products in one download, plus the Templates Pack so you can run the system day to day without building your own trackers from scratch.</p>
+          <p class="product-desc">all four products in one download, plus the Templates Pack — so you're not building your own trackers from scratch at midnight.</p>
           <ul class="product-includes">
             <li>Start Today ($8)</li><li>Mindset Files ($19)</li><li>Faceless Growth Playbook ($39)</li><li>Ground Up ($79)</li><li>Templates Pack included</li>
           </ul>
@@ -453,16 +469,16 @@
           <div class="price-row"><span class="price-now rainbow-text">$149</span><span class="price-was">$229</span></div>
           <p class="price-note">launch price — all 4 + Templates Pack in one file</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $149</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
       <!-- $250 inner circle -->
       <article class="product">
         <div>
-          <div class="product-top"><span class="product-kicker">top tier — limited by attention, not hype</span><span class="badge badge-fill">inner circle</span></div>
+          <div class="product-top"><span class="product-kicker">top tier — not for everybody</span><span class="badge badge-fill">inner circle</span></div>
           <h3>inner circle</h3>
-          <p class="product-desc">Everything in the Bundle, plus everything released in the next 12 months — no re-buying. Private Inner Circle channel in the Discord and priority DM replies. For people who are serious about the long game.</p>
+          <p class="product-desc">everything in the bundle, plus everything i release for the next 12 months — no re-buying. private channel in the discord, priority replies in my DMs. for the ones playing the long game.</p>
           <ul class="product-includes">
             <li>everything in the Bundle</li><li>every product for next 12 months</li><li>private Inner Circle Discord channel</li><li>priority DM replies</li>
           </ul>
@@ -471,85 +487,67 @@
           <div class="price-row"><span class="price-now rainbow-text">$250</span><span class="price-was">$399</span></div>
           <p class="price-note">launch price</p>
           <a class="buy-btn" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">DM to buy — $250</a>
-          <p class="buy-flow">DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today.</p>
+          <p class="buy-flow">DM @bzyy0t. pay, get the file, start today.</p>
         </div>
       </article>
 
       <div class="bundle-note">
-        <p><strong>not sure where to start?</strong> Start Today at $8 if you need momentum this week. Ground Up at $79 if you want the whole system in one go. Bundle / Inner Circle if you're all-in.</p>
+        <p><strong>can't decide?</strong> $8 if you need momentum this week. $79 if you want the whole system in one go. the bundle if you're not planning on stopping.</p>
         <a class="btn btn-ghost" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener" style="min-height:48px">ask in DMs ↗</a>
       </div>
 
       <div style="margin-top:40px">
         <div class="section-head" style="margin-bottom:20px"><h2 style="font-size:24px">how it works</h2></div>
         <div class="steps">
-          <div class="step"><b>01</b><h4>dm @bzyy0t</h4><p>Message on Instagram or Discord with the product name. You'll get payment details back in the same thread.</p></div>
-          <div class="step"><b>02</b><h4>pay &amp; get the file</h4><p>Pay, get the file right in your DMs. No waiting for a course platform, no login to lose.</p></div>
-          <div class="step"><b>03</b><h4>start today</h4><p>Work through it, post your progress, document the process. That's the brand — and the method.</p></div>
+          <div class="step"><b>01</b><h4>dm @bzyy0t</h4><p>send the product name. payment details come back in the same thread.</p></div>
+          <div class="step"><b>02</b><h4>pay &amp; get the file</h4><p>the file lands in your DMs right after. no platform, no login to lose.</p></div>
+          <div class="step"><b>03</b><h4>start today</h4><p>run it. post your progress. that's the method — and the brand.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- 4. HONEST NOTE -->
+    <!-- HONEST NOTE -->
     <section class="section" style="padding-top:8px">
       <div class="honest">
         <h2>real talk</h2>
-        <p class="big">no guarantees. no guru talk.</p>
-        <p>this is a system and a mindset — what you get out of it is what you put into it. post your progress, document the process.</p>
-        <p>If you're looking for overnight results, don't buy this. If you're building from the ground up and you're willing to show up daily, start today.</p>
+        <p class="big">no guarantees.</p>
+        <p>nothing here does the work for you. this is a system and a mindset — what you get out of it is exactly what you put into it.</p>
+        <p>if you want overnight, don't buy this. if you're building from zero and you'll show up daily, start at $8.</p>
       </div>
     </section>
 
-    <!-- TIPS -->
-    <section class="section" id="tips" style="padding-top:8px">
-      <div class="section-head">
+    <!-- TIPS TEASER -->
+    <section class="section" style="padding-top:8px">
+      <div class="teaser">
         <h2>free game.</h2>
-        <p>new tip every day. no fluff.</p>
+        <p>one tip a day, posted free. the stuff i'd tell you in person — no fluff, no filler.</p>
+        <a href="tips.html">read the tips →</a>
       </div>
-<!-- TIPS-INSERT-HERE -->
-      <article class="tip">
-        <p class="tip-date">2026-11-27</p>
-        <h3>no zero days</h3>
-        <p>a tiny done beats a perfect skipped. five minutes counts. one post counts. one page counts.</p>
-        <p>the streak was never about intensity — it's about never letting a day hit zero. momentum is the whole game. protect it like it's money.</p>
-      </article>
-      <article class="tip">
-        <p class="tip-date">2026-11-27</p>
-        <h3>post before you feel ready</h3>
-        <p>nobody's first posts pop. mine didn't either. you don't learn this from planning — you learn it from reps.</p>
-        <p>post it ugly, read what happens, adjust, post again. ready is a feeling that shows up after you start, not before.</p>
-      </article>
-      <article class="tip">
-        <p class="tip-date">2026-11-27</p>
-        <h3>track one number</h3>
-        <p>pick one number and check it every day. posts shipped. workouts done. dollars saved. doesn't matter which one.</p>
-        <p>what gets measured gets fixed. when the number moves, you know why. when it stalls, you know where to look.</p>
-      </article>
     </section>
 
     <!-- FAQ -->
     <section class="section" id="faq" style="padding-top:8px">
-      <div class="section-head"><h2>faq</h2><p>straight answers, no fine print.</p></div>
+      <div class="section-head"><h2>faq</h2><p>straight answers. no fine print.</p></div>
       <div class="faq">
         <details>
           <summary>how do I buy?</summary>
-          <p>DM @bzyy0t on Instagram or Discord to buy — pay, get the file, start today. Say which product you want, you'll get payment details, and the file lands in your DMs after payment.</p>
+          <p>DM @bzyy0t on Instagram or Discord. say which one you want, you get the payment details, the file lands in your DMs after payment. that's it.</p>
         </details>
         <details>
           <summary>what format are the courses?</summary>
-          <p>PDF files (plus templates / trackers where listed) you can read on your phone. Ground Up includes workbook exercises. The Bundle includes the Templates Pack: habit tracker, daily planner, content calendar, and weekly review.</p>
+          <p>PDFs you can read on your phone, plus templates and trackers where listed. Ground Up has workbook exercises. the Bundle includes the Templates Pack: habit tracker, daily planner, content calendar, weekly review.</p>
         </details>
         <details>
           <summary>which one should I start with?</summary>
-          <p>$8 Start Today for a 7-day reset. $79 Ground Up if you want the full system. $149 Bundle or $250 Inner Circle if you want everything, including future drops (Inner Circle covers the next 12 months).</p>
+          <p>$8 Start Today if you need a reset this week. $79 Ground Up if you want the full system. $149 Bundle or $250 Inner Circle if you want everything — Inner Circle covers every drop for the next 12 months.</p>
         </details>
         <details>
           <summary>what's in the discord?</summary>
-          <p>A general chat to post progress and document the process, plus owner-only channels with the files, FAQs, and updates. Inner Circle members get a private channel and priority DM replies. This brand doesn't do constant updates — it's built to run clean and quiet.</p>
+          <p>a general chat for posting progress and documenting the process. owner-only channels hold the files and updates. Inner Circle gets a private channel and priority replies. it runs quiet on purpose.</p>
         </details>
         <details>
           <summary>is this financial advice or a guarantee?</summary>
-          <p>No. No guarantees, no guru talk. These are mindset, discipline, and faceless growth systems. What you get out of it is what you put into it.</p>
+          <p>no. no guarantees, no guru talk. mindset, discipline, and faceless growth systems — what you get out is what you put in.</p>
         </details>
       </div>
     </section>
@@ -558,7 +556,7 @@
     <section class="section" id="ask" style="padding-top:8px">
       <div class="section-head">
         <h2>ask me anything.</h2>
-        <p>got a question about the grind, the content, or the courses? ask it here. i read every one — answers land in my discord and straight back to your email.</p>
+        <p>question about the grind, the content, or a course — ask it here. i read every one. answers land in the discord and straight back to your email.</p>
       </div>
       <form id="ask-form" class="ask-form">
         <label>name <span>(optional)</span>
@@ -587,6 +585,7 @@
     </div>
     <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital files delivered by DM after payment.</p>
   </footer>
+</div>
 </div>
 <script>
 (function(){

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="bzyy0t — free game. one tip a day on discipline, mindset, and building from zero. no fluff." />
+<link rel="icon" href="data:," />
+<title>bzyy0t — free game.</title>
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f5f5f4;
+    --text:#0a0a0a;
+    --text-2:#525252;
+    --text-3:#737373;
+    --line:#e5e5e5;
+    --line-strong:#0a0a0a;
+    --btn-bg:#0a0a0a;
+    --btn-text:#ffffff;
+    --btn-outline:#0a0a0a;
+    --card:#ffffff;
+    --tag-bg:#0a0a0a;
+    --tag-text:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0a0a;
+      --bg-soft:#141414;
+      --text:#fafafa;
+      --text-2:#a3a3a3;
+      --text-3:#737373;
+      --line:#262626;
+      --line-strong:#fafafa;
+      --btn-bg:#fafafa;
+      --btn-text:#0a0a0a;
+      --btn-outline:#fafafa;
+      --card:#0a0a0a;
+      --tag-bg:#fafafa;
+      --tag-text:#0a0a0a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family: ui-sans-system, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  a{color:inherit}
+
+  /* sidebar */
+  .sidebar{
+    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
+    background:#0a0a0a;color:#fafafa;
+    display:flex;flex-direction:column;
+    padding:30px 24px 26px;
+  }
+  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
+  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
+  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
+  .side-links a{
+    text-decoration:none;font-size:14.5px;color:#a3a3a3;
+    padding:9px 0;min-height:40px;display:flex;align-items:center;
+  }
+  .side-links a:hover{color:#fafafa}
+  .side-links a.active{color:#fafafa;font-weight:600}
+  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
+  .main{margin-left:200px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
+  @media(max-width:860px){
+    .sidebar{
+      position:static;width:auto;
+      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
+      padding:16px 20px;
+    }
+    .side-tag{display:none}
+    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
+    .side-links a{padding:8px 8px;min-height:40px}
+    .side-foot{display:none}
+    .main{margin-left:0}
+    .wrap{padding:0 20px}
+  }
+
+  /* sections */
+  .section{padding:72px 0}
+  .section-head{margin-bottom:36px}
+  .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
+  .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+
+  /* tips */
+  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
+  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
+  .tip .tip-date{font-size:12px;letter-spacing:.12em;color:var(--text-3);font-weight:700;margin-bottom:8px}
+  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
+
+  /* store teaser */
+  .teaser{border-top:1px solid var(--line-strong);padding:28px 0 4px}
+  .teaser h2{font-size:26px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
+  .teaser p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+  .teaser a{
+    display:inline-flex;align-items:center;min-height:48px;margin-top:14px;
+    font-size:15px;font-weight:700;text-transform:lowercase;text-underline-offset:4px;
+  }
+
+  footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
+  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
+  .footer-links{display:flex;gap:8px}
+  .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
+
+  /* rainbow accent — a few pops only, used sparingly */
+  .rainbow-text{
+    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
+    background-size:300% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:rainbow-shift 8s linear infinite;
+  }
+  @keyframes rainbow-shift{
+    0%{background-position:0% 50%}
+    100%{background-position:300% 50%}
+  }
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="side-logo" href="index.html">bzyy0t</a>
+  <p class="side-tag">building from the ground up.</p>
+  <nav class="side-links" aria-label="Main">
+    <a href="index.html">home</a>
+    <a href="index.html#store">the courses</a>
+    <a href="tips.html" class="active">free game</a>
+    <a href="index.html#ask">ask me</a>
+    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+  </nav>
+  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
+</aside>
+
+<div class="main">
+<div class="wrap">
+  <main>
+    <!-- TIPS -->
+    <section class="section" id="tips">
+      <div class="section-head">
+        <h2>free game.</h2>
+        <p>new tip every day. no fluff, no filler — just what's actually working, while it's working.</p>
+      </div>
+<!-- TIPS-INSERT-HERE -->
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>no zero days</h3>
+        <p>a tiny done beats a perfect skipped. five minutes counts. one post counts. one page counts.</p>
+        <p>the streak was never about intensity — it's about never letting a day hit zero. momentum is the whole game. protect it like it's money.</p>
+      </article>
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>post before you feel ready</h3>
+        <p>nobody's first posts pop. mine didn't either. you don't learn this from planning — you learn it from reps.</p>
+        <p>post it ugly, read what happens, adjust, post again. ready is a feeling that shows up after you start, not before.</p>
+      </article>
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>track one number</h3>
+        <p>pick one number and check it every day. posts shipped. workouts done. dollars saved. doesn't matter which one.</p>
+        <p>what gets measured gets fixed. when the number moves, you know why. when it stalls, you know where to look.</p>
+      </article>
+    </section>
+
+    <!-- STORE TEASER -->
+    <section class="section" style="padding-top:8px">
+      <div class="teaser">
+        <h2>the tips are free. the system isn't.</h2>
+        <p>when you're ready for the full thing — the courses are on the home page. start at $8.</p>
+        <a href="index.html#store">see the courses →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
+        <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital files delivered by DM after payment.</p>
+  </footer>
+</div>
+</div>
+</body>
+</html>
