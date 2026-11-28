@@ -243,6 +243,26 @@
   .footer-links{display:flex;gap:8px}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
 
+  /* tips */
+  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
+  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
+  .tip .tip-date{font-size:12px;letter-spacing:.12em;color:var(--text-3);font-weight:700;margin-bottom:8px}
+  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
+
+  /* ask */
+  .ask-form{max-width:560px;display:grid;gap:16px}
+  .ask-form label{display:grid;gap:8px;font-size:14px;font-weight:600}
+  .ask-form label span{color:var(--text-3);font-weight:500}
+  .ask-form input[type="text"],.ask-form input[type="email"],.ask-form textarea{
+    width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
+    background:var(--bg);color:var(--text);font:inherit;font-size:15px;
+  }
+  .ask-form textarea{resize:vertical;min-height:120px}
+  .ask-form input:focus,.ask-form textarea:focus{outline:2px solid var(--line-strong);outline-offset:1px}
+  .ask-form .btn{justify-self:start;cursor:pointer;font:inherit}
+  .ask-status{margin:0;color:var(--text-2);font-size:15px}
+  .ask-done{font-size:17px;font-weight:600;margin:0}
+
   /* rainbow accent — a few pops only, used sparingly */
   .rainbow-text{
     background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
@@ -327,6 +347,24 @@
         <p><strong>how buying works:</strong> DM <strong>@bzyy0t</strong> on Instagram or Discord to buy — pay, get the file, start today. You'll get the PDF / files right in the DM after payment. No account to create.</p>
         <span class="launch-pill">launch pricing — live now</span>
       </div>
+
+      <!-- free -->
+      <article class="product">
+        <div>
+          <div class="product-top"><span class="product-kicker">free — start here</span><span class="badge">free</span></div>
+          <h3>the free files</h3>
+          <p class="product-desc">the starter pack. 3-day discipline reset, 10 hooks, daily checklists. no catch, no email needed — just download it and start.</p>
+          <ul class="product-includes">
+            <li>3-day discipline reset</li><li>10 hooks</li><li>daily checklists</li>
+          </ul>
+        </div>
+        <div class="product-side">
+          <div class="price-row"><span class="price-now rainbow-text">$0</span></div>
+          <p class="price-note">free — no catch</p>
+          <a class="buy-btn buy-btn-outline" href="https://bzyy0t.lol/free-starter-pack.pdf">download free</a>
+          <p class="buy-flow">instant download. no email, no DM needed.</p>
+        </div>
+      </article>
 
       <!-- $8 -->
       <article class="product">
@@ -462,6 +500,33 @@
       </div>
     </section>
 
+    <!-- TIPS -->
+    <section class="section" id="tips" style="padding-top:8px">
+      <div class="section-head">
+        <h2>free game.</h2>
+        <p>new tip every day. no fluff.</p>
+      </div>
+<!-- TIPS-INSERT-HERE -->
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>no zero days</h3>
+        <p>a tiny done beats a perfect skipped. five minutes counts. one post counts. one page counts.</p>
+        <p>the streak was never about intensity — it's about never letting a day hit zero. momentum is the whole game. protect it like it's money.</p>
+      </article>
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>post before you feel ready</h3>
+        <p>nobody's first posts pop. mine didn't either. you don't learn this from planning — you learn it from reps.</p>
+        <p>post it ugly, read what happens, adjust, post again. ready is a feeling that shows up after you start, not before.</p>
+      </article>
+      <article class="tip">
+        <p class="tip-date">2026-11-27</p>
+        <h3>track one number</h3>
+        <p>pick one number and check it every day. posts shipped. workouts done. dollars saved. doesn't matter which one.</p>
+        <p>what gets measured gets fixed. when the number moves, you know why. when it stalls, you know where to look.</p>
+      </article>
+    </section>
+
     <!-- FAQ -->
     <section class="section" id="faq" style="padding-top:8px">
       <div class="section-head"><h2>faq</h2><p>straight answers, no fine print.</p></div>
@@ -488,6 +553,28 @@
         </details>
       </div>
     </section>
+
+    <!-- ASK -->
+    <section class="section" id="ask" style="padding-top:8px">
+      <div class="section-head">
+        <h2>ask me anything.</h2>
+        <p>got a question about the grind, the content, or the courses? ask it here. i read every one — answers land in my discord and straight back to your email.</p>
+      </div>
+      <form id="ask-form" class="ask-form">
+        <label>name <span>(optional)</span>
+          <input type="text" name="name" autocomplete="name">
+        </label>
+        <label>email
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>question
+          <textarea name="question" required rows="5"></textarea>
+        </label>
+        <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-solid">send it</button>
+        <p id="ask-status" class="ask-status" hidden></p>
+      </form>
+    </section>
   </main>
 
   <footer>
@@ -501,5 +588,43 @@
     <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital files delivered by DM after payment.</p>
   </footer>
 </div>
+<script>
+(function(){
+  var form=document.getElementById('ask-form');
+  if(!form){return;}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var status=document.getElementById('ask-status');
+    function showSuccess(){
+      form.innerHTML="<p class=\"ask-done\">sent. i'll get back to you — check your email.</p>";
+    }
+    function showFail(){
+      status.hidden=false;
+      status.innerHTML="didn't go through — grab me in the <a href=\"https://discord.gg/SCJSWvHR55\" target=\"_blank\" rel=\"noopener\">discord</a> instead.";
+    }
+    var data=new FormData(form);
+    if((data.get('website')||'').toString().trim()!==''){ showSuccess(); return; }
+    var name=(data.get('name')||'').toString().trim();
+    var email=(data.get('email')||'').toString().trim();
+    var question=(data.get('question')||'').toString().trim();
+    var payload={
+      access_key:'317bfe4f-8807-46b9-83c4-1ac120bc1735',
+      subject:'new question from bzyy0t.lol',
+      from_name:name||'site visitor',
+      name:name||'—',
+      email:email,
+      message:question,
+      botcheck:false
+    };
+    fetch('https://api.web3forms.com/submit',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(payload)
+    }).then(function(r){ return r.json(); }).then(function(j){
+      if(j && j.success){ showSuccess(); } else { showFail(); }
+    }).catch(function(){ showFail(); });
+  });
+})();
+</script>
 </body>
 </html>
