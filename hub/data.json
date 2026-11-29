@@ -649,6 +649,16 @@
   ],
   "tips": [
     {
+      "date": "2026-11-29",
+      "summary": "Grinding on no sleep isn't discipline. Focus, mood, training — everything runs on sleep first. Hard cutoff tonight.",
+      "title": "sleep before you grind"
+    },
+    {
+      "date": "2026-11-28",
+      "summary": "Your desk is your head. Clear space, clear start — 10 minutes, trash out, phone in the other room, one task only.",
+      "title": "clean your space first"
+    },
+    {
       "date": "2026-11-27",
       "summary": "One thing done beats a perfect plan. A zero day is the only real loss.",
       "title": "no zero days"
@@ -664,6 +674,6 @@
       "title": "track one number"
     }
   ],
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "version": 2
 }
