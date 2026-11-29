@@ -122,6 +122,19 @@
   .footer-links{display:flex;gap:8px;flex-wrap:wrap}
   .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
 
+  /* newsletter easter egg */
+  .egg{border-top:1px solid var(--line);padding:20px 0 0;max-width:560px}
+  .egg summary{cursor:pointer;list-style:none;color:var(--text-3);font-size:14px;font-weight:600;letter-spacing:.02em}
+  .egg summary::-webkit-details-marker{display:none}
+  .egg summary:hover{color:var(--text)}
+  .egg-body p{color:var(--text-2);font-size:15px;line-height:1.65;margin:14px 0 0}
+  .egg-form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .egg-form input[type="email"]{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:inherit;font-size:15px}
+  .egg-form input[type="email"]:focus{outline:2px solid var(--line-strong);outline-offset:1px}
+  .egg-form button{padding:14px 22px;border:1px solid var(--text);border-radius:999px;background:var(--text);color:var(--bg);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+  .egg-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .egg .egg-status{color:var(--text);font-weight:600}
+
   /* rainbow accent — a few pops only, used sparingly */
   .rainbow-text{
     background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
@@ -196,13 +209,21 @@
       </article>
     </section>
 
-    <!-- NEWSLETTER -->
-    <section class="section" id="newsletter" style="padding-top:8px">
-      <div class="section-head">
-        <h2>free game, in your inbox.</h2>
-        <p>one email every 2 weeks — the newest tips plus one that never hits the site. no spam. unsubscribe anytime.</p>
-      </div>
-      <iframe width="540" height="305" src="https://f225b114.sibforms.com/v2/serve/MUIFALH_GF8XiLSPi1152Y1aiJO7c3sON4-EkpemKtvu6Y4yqAatmr0kQn8PqDgR666k1mOD9U9T6zpjxfxcA2iQt42lMcKUc4KHLY3XmrrfGAosq3z6Pn7mO1LdiWp51QReL5iDkjk61rkISFwDVwdCrYc4sxGnN3nDAnL7RRQf_M_3wCSLqStwCOwstkfqkaTF2C5HrJA_0ecUcw==" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;"></iframe>
+    <!-- NEWSLETTER — easter egg -->
+    <section class="section" style="padding-top:0;padding-bottom:52px">
+      <details class="egg">
+        <summary>still here? most people aren't.</summary>
+        <div class="egg-body">
+          <p>there's a version of the free game that comes to you. one email every 2 weeks — the newest tips, plus one that never hits the site. no spam. unsubscribe anytime.</p>
+          <form class="egg-form" method="POST" action="https://f225b114.sibforms.com/serve/MUIFALH_GF8XiLSPi1152Y1aiJO7c3sON4-EkpemKtvu6Y4yqAatmr0kQn8PqDgR666k1mOD9U9T6zpjxfxcA2iQt42lMcKUc4KHLY3XmrrfGAosq3z6Pn7mO1LdiWp51QReL5iDkjk61rkISFwDVwdCrYc4sxGnN3nDAnL7RRQf_M_3wCSLqStwCOwstkfqkaTF2C5HrJA_0ecUcw==">
+            <input type="email" name="EMAIL" required placeholder="your email" autocomplete="email" aria-label="email address">
+            <input type="text" name="email_address_check" value="" class="egg-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="locale" value="en">
+            <button type="submit">i'm in</button>
+          </form>
+          <p class="egg-status" hidden>you're in. first issue lands within 2 weeks.</p>
+        </div>
+      </details>
     </section>
 
     <!-- STORE TEASER -->
@@ -227,5 +248,18 @@
   </footer>
 </div>
 </div>
+<script>
+document.querySelectorAll('.egg-form').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f))})
+      .then(function(r){
+        if(r.ok){ f.hidden=true; var s=f.parentElement.querySelector('.egg-status'); if(s){s.hidden=false;} }
+        else{ f.submit(); }
+      })
+      .catch(function(){ f.submit(); });
+  });
+});
+</script>
 </body>
 </html>
