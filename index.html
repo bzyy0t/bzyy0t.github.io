@@ -41,78 +41,67 @@
     }
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
   body{
     margin:0;
     background:var(--bg);
     color:var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Liberation Sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
     overflow-wrap:break-word;
+    overflow-x:clip;
   }
   a{color:inherit}
   a:focus-visible,button:focus-visible,summary:focus-visible{
     outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
   }
-  section[id]{scroll-margin-top:24px}
+  section[id],article[id]{scroll-margin-top:84px}
 
-  /* sidebar */
-  .sidebar{
-    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
+  /* sticky mini-header — wordmark + courses, nothing else fighting for space */
+  .topbar{
+    position:sticky;top:0;z-index:20;
     background:#0a0a0a;color:#fafafa;
-    display:flex;flex-direction:column;
-    padding:30px 24px 26px;
+    display:flex;align-items:center;gap:14px;
+    padding:8px 20px;
   }
-  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
-  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
-  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
-  .side-links a{
-    text-decoration:none;font-size:14.5px;color:#a3a3a3;
-    padding:9px 0;min-height:40px;display:flex;align-items:center;
+  .top-logo{font-weight:800;letter-spacing:-0.04em;font-size:21px;text-decoration:none;color:#fafafa;line-height:1;padding:8px 0}
+  .top-links{margin-left:auto;display:flex;align-items:center;gap:2px}
+  .top-links a{
+    color:#a3a3a3;text-decoration:none;font-size:14px;font-weight:600;
+    padding:10px 10px;min-height:44px;display:inline-flex;align-items:center;
     transition:color .15s ease;
   }
-  .side-links a:hover{color:#fafafa}
-  .side-links a.active{color:#fafafa;font-weight:600}
-  .side-links a.active::before{
-    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
-    margin-right:10px;flex:none;
-  }
-  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
-  .main{margin-left:200px}
-  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
-  @media(max-width:860px){
-    .sidebar{
-      position:static;width:auto;
-      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
-      padding:16px 20px;
-    }
-    .side-tag{display:none}
-    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
-    .side-links a{padding:8px 8px;min-height:40px}
-    .side-foot{display:none}
-    .main{margin-left:0}
-    .wrap{padding:0 20px}
+  .top-links a:hover{color:#fafafa}
+  .top-links a.top-cta{color:#fafafa;border:1px solid #404040;border-radius:999px;padding:10px 16px;margin-left:6px}
+  .top-links a.top-cta:hover{border-color:#fafafa}
+  @media(max-width:480px){
+    .topbar{padding:8px 16px}
+    .top-links a{padding:10px 7px;font-size:13.5px}
+    .top-links a.top-cta{padding:10px 13px}
   }
 
-  /* hero */
-  .hero{padding:68px 0 40px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 28px}
+  @media(max-width:860px){ .wrap{padding:0 20px} }
+
+  /* hero — tight */
+  .hero{padding:56px 0 36px}
   .hero-eyebrow{
     font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);
-    margin:0 0 20px;font-weight:600;
+    margin:0 0 18px;font-weight:600;
   }
   .hero h1{
-    font-size:clamp(64px, 14vw, 132px);
+    font-size:clamp(64px, 14vw, 120px);
     line-height:.9;letter-spacing:-0.06em;font-weight:800;margin:0;
   }
   .hero-tag{
     font-size:clamp(22px, 3.5vw, 32px);line-height:1.2;letter-spacing:-0.03em;
-    font-weight:600;margin:22px 0 0;max-width:640px;
+    font-weight:600;margin:20px 0 0;max-width:640px;
   }
   .hero-sub{
-    font-size:17px;color:var(--text-2);max-width:520px;margin:16px 0 0;line-height:1.6;
+    font-size:16.5px;color:var(--text-2);max-width:520px;margin:14px 0 0;line-height:1.6;
   }
-  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:28px}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:8px;
     min-height:52px;padding:14px 26px;border-radius:999px;
@@ -124,9 +113,12 @@
   @media (prefers-color-scheme: dark){ .btn-solid{color:#0a0a0a} }
   @media (prefers-color-scheme: light){ .btn-solid{color:#fff} }
   .btn-ghost{background:transparent;color:var(--text)}
-  .hero-note{margin-top:18px;font-size:13px;color:var(--text-3)}
-  @media(max-width:640px){ .hero{padding:48px 0 34px} }
-
+  .hero-quiet{
+    font-size:15px;font-weight:700;text-transform:lowercase;text-underline-offset:4px;
+    display:inline-flex;align-items:center;min-height:52px;padding:0 6px;
+  }
+  .hero-note{margin-top:16px;font-size:13px;color:var(--text-3)}
+  @media(max-width:640px){ .hero{padding:40px 0 30px} }
 
   /* check-back strip */
   .strip{
@@ -148,14 +140,15 @@
   }
 
   /* folded includes — styled to match the cards */
-  .includes-fold{margin-top:14px}
+  .includes-fold{margin-top:12px}
   .includes-fold summary{
     cursor:pointer;list-style:none;color:var(--text-3);font-size:13.5px;font-weight:600;
-    display:inline-flex;align-items:center;padding:6px 0;min-height:32px;
+    display:inline-flex;align-items:center;padding:6px 0;min-height:36px;
   }
   .includes-fold summary::-webkit-details-marker{display:none}
   .includes-fold summary:hover{color:var(--text)}
   .includes-fold .product-includes{margin-top:6px}
+  .includes-fold .fold-note{font-size:13.5px;color:var(--text-2);margin:10px 0 0;line-height:1.6;max-width:620px}
 
   /* folded push manifesto — summary keeps the block's big type */
   .push-fold summary{
@@ -194,8 +187,8 @@
     .push{padding:32px 22px 36px;margin-left:-8px;margin-right:-8px}
   }
 
-  /* sections */
-  .section{padding:56px 0}
+  /* sections — chapters, with air between them */
+  .section{padding:60px 0}
   .section-head{margin-bottom:28px}
   .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
   .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
@@ -215,7 +208,7 @@
     .mindset-item:last-child{border-bottom:none}
   }
 
-  /* store */
+  /* store intro */
   .store-intro{
     background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;
     padding:20px 22px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;
@@ -230,32 +223,62 @@
   @media (prefers-color-scheme: dark){ .launch-pill{color:#0a0a0a} }
   @media (prefers-color-scheme: light){ .launch-pill{color:#fff} }
 
+  /* start-here path — the whole ladder in one glance */
+  .path-head{margin:30px 0 0}
+  .path-head h3{font-size:22px;letter-spacing:-0.03em;margin:0;text-transform:lowercase;line-height:1}
+  .path-head p{color:var(--text-2);margin:8px 0 0;font-size:15px}
+  .path{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:16px}
+  .path-step{
+    display:flex;align-items:center;gap:12px;
+    padding:10px 18px;min-height:56px;text-decoration:none;
+    border-bottom:1px solid var(--line);background:var(--bg);
+  }
+  .path-step:last-child{border-bottom:none}
+  .path-step:hover{background:var(--bg-soft)}
+  .path-num{font-size:12px;color:var(--text-3);font-weight:700;letter-spacing:.08em;min-width:24px;flex:none}
+  .path-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+  .path-name{font-weight:700;font-size:16px;letter-spacing:-0.02em;text-transform:lowercase;line-height:1.25}
+  .path-desc{color:var(--text-3);font-size:13px;line-height:1.35}
+  .path-price{font-size:20px;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-left:auto;flex:none}
+  .path-monthly{
+    padding:14px 18px;font-size:14px;color:var(--text-2);line-height:1.6;
+    background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;margin-top:12px;
+  }
+  .path-monthly a{font-weight:700;text-underline-offset:4px}
+
+  /* product groups — chapters, not a feed */
+  .group-head{margin:52px 0 2px}
+  .group-head .group-kicker{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--text-3);font-weight:700}
+  .group-head h3{font-size:25px;letter-spacing:-0.03em;margin:8px 0 0;text-transform:lowercase;line-height:1}
+  .group-head p{color:var(--text-2);margin:8px 0 0;font-size:15px;max-width:520px}
+
+  /* product cards — lighter: name, one line, price, buy; the rest folds */
   .product{
     display:grid;grid-template-columns:1fr auto;gap:24px;
-    padding:26px 0;border-bottom:1px solid var(--line);align-items:start;
+    padding:22px 0;border-bottom:1px solid var(--line);align-items:start;
   }
-  .product:first-of-type{border-top:1px solid var(--line);margin-top:24px}
-  .product-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+  .group .product:first-of-type{border-top:1px solid var(--line);margin-top:18px}
+  .product-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
   .product-kicker{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--text-3);font-weight:700}
   .badge{
     font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
     border:1px solid var(--line-strong);border-radius:999px;padding:5px 9px;
   }
   .badge-fill{background:var(--text);color:var(--bg);border-color:var(--text)}
-  .product h3{font-size:26px;letter-spacing:-0.03em;line-height:1.05;margin:0;text-transform:lowercase}
+  .product h3{font-size:24px;letter-spacing:-0.03em;line-height:1.05;margin:0;text-transform:lowercase}
   .product h3 .sub{color:var(--text-2);font-weight:500}
-  .product-desc{color:var(--text-2);font-size:15.5px;line-height:1.65;margin:12px 0 0;max-width:620px}
+  .product-desc{color:var(--text-2);font-size:15px;line-height:1.6;margin:8px 0 0;max-width:620px}
   .product-includes{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
   .product-includes li{
     font-size:13px;border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--text-2);background:var(--bg);
   }
-  .product-side{text-align:right;min-width:190px}
+  .product-side{text-align:right;min-width:180px}
   .price-row{display:flex;align-items:baseline;gap:10px;justify-content:flex-end}
-  .price-now{font-size:32px;font-weight:800;letter-spacing:-0.04em;line-height:1}
-  .price-was{font-size:16px;color:var(--text-3);text-decoration:line-through}
+  .price-now{font-size:28px;font-weight:800;letter-spacing:-0.04em;line-height:1}
+  .price-was{font-size:15px;color:var(--text-3);text-decoration:line-through}
   .price-note{font-size:12px;color:var(--text-3);margin-top:6px}
   .buy-btn{
-    margin-top:16px;display:inline-flex;align-items:center;justify-content:center;
+    margin-top:14px;display:inline-flex;align-items:center;justify-content:center;
     min-height:48px;padding:12px 22px;border-radius:999px;background:var(--btn-bg);
     text-decoration:none;font-weight:600;font-size:14.5px;width:100%;text-align:center;
   }
@@ -264,7 +287,7 @@
   .buy-btn-outline{background:transparent;color:var(--text);border:1px solid var(--btn-outline)}
   .buy-flow{font-size:12.5px;color:var(--text-3);margin-top:10px;line-height:1.5;text-align:right}
   @media(max-width:700px){
-    .product{grid-template-columns:1fr}
+    .product{grid-template-columns:1fr;gap:14px}
     .product-side{text-align:left;min-width:0}
     .price-row{justify-content:flex-start}
     .buy-btn{width:auto}
@@ -272,7 +295,7 @@
   }
 
   .bundle-note{
-    margin-top:28px;border:1px dashed var(--line-strong);border-radius:16px;padding:20px 22px;
+    margin-top:32px;border:1px dashed var(--line-strong);border-radius:16px;padding:20px 22px;
     display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;
   }
   .bundle-note p{margin:0;font-size:15px;line-height:1.6;max-width:640px}
@@ -319,7 +342,7 @@
   .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
   .footer-links{display:flex;gap:8px;flex-wrap:wrap}
-  .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
+  .footer-links a{padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
 
   /* ask */
   .ask-form{max-width:560px;display:grid;gap:16px}
@@ -344,7 +367,7 @@
   .egg-form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
   .egg-form input[type="email"]{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:inherit;font-size:15px}
   .egg-form input[type="email"]:focus{outline:2px solid var(--line-strong);outline-offset:1px}
-  .egg-form button{padding:14px 22px;border:1px solid var(--text);border-radius:999px;background:var(--text);color:var(--bg);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+  .egg-form button{padding:14px 22px;border:1px solid var(--text);border-radius:999px;background:var(--text);color:var(--bg);font:inherit;font-size:15px;font-weight:600;cursor:pointer;min-height:48px}
   .egg-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
   .egg .egg-status{color:var(--text);font-weight:600}
 
@@ -367,20 +390,15 @@
 </style>
 </head>
 <body>
-<aside class="sidebar">
-  <a class="side-logo" href="index.html">bzyy0t</a>
-  <p class="side-tag">building from the ground up.</p>
-  <nav class="side-links" aria-label="Main">
-    <a href="index.html" class="active">home</a>
-    <a href="index.html#store">the courses</a>
+<header class="topbar">
+  <a class="top-logo" href="index.html">bzyy0t</a>
+  <nav class="top-links" aria-label="Main">
     <a href="tips.html">free game</a>
     <a href="index.html#ask">ask me</a>
-    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+    <a class="top-cta" href="index.html#store">the courses</a>
   </nav>
-  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
-</aside>
+</header>
 
-<div class="main">
 <div class="wrap">
   <main>
     <!-- HERO -->
@@ -388,15 +406,14 @@
       <p class="hero-eyebrow">est. from zero — no handouts</p>
       <h1>bzyy0t</h1>
       <p class="hero-tag">building from the <span class="rainbow-text">ground up.</span></p>
-      <p class="hero-sub">i work a real job, build on the side, and post the process as it happens. this page is where the systems live. no guru talk — just what i'm actually doing.</p>
+      <p class="hero-sub">no face. no filming. discipline, mindset, and faceless growth — the systems i actually run, written down. i work a real job and build this on the side. no guru talk.</p>
       <div class="hero-actions">
-        <a class="btn btn-solid" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram — @bzyy0t ↗</a>
-        <a class="btn btn-ghost" href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">join the discord</a>
+        <a class="btn btn-solid" href="https://buy.stripe.com/cNibIT5eB0Vg5oj6hdeQM09">start for $1</a>
+        <a class="hero-quiet" href="#store">see the courses ↓</a>
       </div>
       <p class="hero-note">pay by card, download instantly. no account, no waiting on a DM back, no spam after.</p>
       <p class="hero-note" style="margin-top:8px">1k on instagram. site live. courses rebuilt properly. still just getting started.</p>
     </section>
-
 
     <!-- CHECK-BACK STRIP -->
     <section class="strip" aria-label="check back">
@@ -410,7 +427,7 @@
       </div>
     </section>
 
-    <!-- THE PUSH -->
+    <!-- THE PUSH — the creed, above the store -->
     <section class="push" aria-label="start today">
       <details class="push-fold">
         <summary>nobody's coming to save you.</summary>
@@ -420,7 +437,7 @@
     </section>
 
     <!-- MINDSET -->
-    <section class="section" id="mindset" style="padding-top:44px">
+    <section class="section" id="mindset" style="padding-top:48px">
       <div class="section-head">
         <h2>the mindset</h2>
         <p>three things. every day. that's the whole foundation — everything else is built on top.</p>
@@ -445,261 +462,311 @@
     </section>
 
     <!-- STORE -->
-    <section class="section" id="store" style="padding-top:16px">
+    <section class="section" id="store" style="padding-top:8px">
       <div class="section-head">
         <h2>the courses</h2>
         <p>everything here is earned, not promised. pick where you actually are — not where you wish you were.</p>
       </div>
 
       <div class="store-intro">
-        <p><strong>how buying works:</strong> pick a tier, pay by card, your files download right away — PDFs + audio in one hit. no account to make, nothing to log into later. questions before or after? DM <strong>@bzyy0t</strong> — DMs are for support now, not the checkout line.</p>
+        <p><strong>how buying works:</strong> pick a tier, pay by card, your files download right away — PDFs + audio in one hit. no account to make. questions before or after? DM <strong>@bzyy0t</strong> — DMs are for support now, not the checkout line.</p>
         <span class="launch-pill">launch prices — for now</span>
       </div>
-      <p style="margin:12px 2px 0;font-size:13px;color:var(--text-3)">every paid tier now comes with the audio version too — listen on the go.</p>
 
-      <!-- free -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">free — start here</span><span class="badge">free</span></div>
-          <h3>the free files</h3>
-          <p class="product-desc">the starter pack. a 3-day discipline reset, 10 hooks, and the daily checklists. no email, no catch — take it, run the 3 days, see if the standard fits you. think of this as the outline — day one, right below, is the full guided run.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>3-day discipline reset</li><li>10 hooks</li><li>daily checklists</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$0</span></div>
-          <p class="price-note">free — no catch</p>
-          <a class="buy-btn buy-btn-outline" href="https://bzyy0t.lol/free-starter-pack.pdf">download free</a>
-          <p class="buy-flow">instant download. no email, no DM needed.</p>
-        </div>
-      </article>
+      <!-- START HERE — the ladder in one glance -->
+      <div class="path-head" id="path">
+        <h3>start here</h3>
+        <p>one ladder. every step is an instant download — tap a step to jump to it.</p>
+      </div>
+      <nav class="path" aria-label="the ladder">
+        <a class="path-step" href="#p-free"><span class="path-num">00</span><span class="path-main"><span class="path-name">the free files</span><span class="path-desc">the outline — see if the standard fits you</span></span><span class="path-price rainbow-text">$0</span></a>
+        <a class="path-step" href="#p-just"><span class="path-num">01</span><span class="path-main"><span class="path-name">just start</span><span class="path-desc">the $1 first day — one day, fully scripted</span></span><span class="path-price rainbow-text">$1</span></a>
+        <a class="path-step" href="#p-dayone"><span class="path-num">02</span><span class="path-main"><span class="path-name">day one</span><span class="path-desc">the coached 3-day lock-in</span></span><span class="path-price rainbow-text">$5</span></a>
+        <a class="path-step" href="#p-start"><span class="path-num">03</span><span class="path-main"><span class="path-name">start today</span><span class="path-desc">the 7-day discipline reset</span></span><span class="path-price rainbow-text">$8</span></a>
+        <a class="path-step" href="#p-mindset"><span class="path-num">04</span><span class="path-main"><span class="path-name">mindset files</span><span class="path-desc">the core lessons</span></span><span class="path-price rainbow-text">$19</span></a>
+        <a class="path-step" href="#p-playbook"><span class="path-num">05</span><span class="path-main"><span class="path-name">faceless growth playbook</span><span class="path-desc">build in private, grow in public</span></span><span class="path-price rainbow-text">$39</span></a>
+        <a class="path-step" href="#p-groundup"><span class="path-num">06</span><span class="path-main"><span class="path-name">ground up</span><span class="path-desc">the full system, flagship</span></span><span class="path-price rainbow-text">$79</span></a>
+        <a class="path-step" href="#p-bundle"><span class="path-num">07</span><span class="path-main"><span class="path-name">everything bundle</span><span class="path-desc">every course, one price</span></span><span class="path-price rainbow-text">$149</span></a>
+        <a class="path-step" href="#p-inner"><span class="path-num">08</span><span class="path-main"><span class="path-name">inner circle</span><span class="path-desc">everything, plus 12 months of drops</span></span><span class="path-price rainbow-text">$250</span></a>
+      </nav>
+      <p class="path-monthly">or stay in the room monthly — <a href="#p-insider">insider, $12/month</a> · <a href="#p-allaccess">all access pass, $35/month</a>. cancel anytime.</p>
 
-      <!-- $1 just start -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">the $1 first day — one day, not a program</span><span class="badge">1 day</span></div>
-          <h3>just start <span class="sub">— the $1 first day</span></h3>
-          <p class="product-desc">one single day, scripted hour by hour — the night-before setup, the wake block, the one hard thing, the training minimum, the evening score. the free files outline 3 days; this scripts one day completely, with the scorecard to prove it and the audio to start it.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>the one-day blueprint — your day, hour by hour</li><li>the 5 non-negotiables + fixes when the day goes sideways</li><li>printable daily scorecard — score every day out of 10</li><li>kickoff briefing — press play when the alarm goes off</li>
-            </ul>
-          </details>
+      <!-- GROUP 1 — START -->
+      <div class="group">
+        <div class="group-head">
+          <span class="group-kicker">chapter 01 — start</span>
+          <h3>the on-ramp</h3>
+          <p>cheap on purpose. prove it to yourself first, then climb.</p>
         </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$1</span><span class="price-was">$5</span></div>
-          <p class="price-note">launch price — cheaper than the coffee</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/cNibIT5eB0Vg5oj6hdeQM09">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
 
-      <!-- $5 day one -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">the coached run — 3 days</span><span class="badge">3 days</span></div>
-          <h3>day one <span class="sub">— the 3-day lock-in</span></h3>
-          <p class="product-desc">not ready for the full reset? start here. the free files give you the outline — day one gives you the coaching: the exact protocol for each day, what to do the moment you slip, and a score at the end that tells you the truth. 3 days, fully guided, audio in your ear the whole way.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>the full day-by-day protocol — phone cage, room rebuild, deep-work block</li><li>per-day fixes for when you slip</li><li>scored 15-box tracker + day-3 review</li><li>kickoff + day-3 audio briefings</li><li>ends by setting your 7-day standard</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$5</span><span class="price-was">$25</span></div>
-          <p class="price-note">80% off — launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/14A5kvbCZ6fAdUP0WTeQM06">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+        <!-- free -->
+        <article class="product" id="p-free">
+          <div>
+            <div class="product-top"><span class="product-kicker">free — start here</span><span class="badge">free</span></div>
+            <h3>the free files</h3>
+            <p class="product-desc">the starter pack — a 3-day discipline reset, 10 hooks, daily checklists. think of it as the outline. no email, no catch.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>3-day discipline reset</li><li>10 hooks</li><li>daily checklists</li>
+              </ul>
+              <p class="fold-note">day one, right below, is the same 3 days fully coached — this is the outline, that's the guided run.</p>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$0</span></div>
+            <p class="price-note">free — no catch</p>
+            <a class="buy-btn buy-btn-outline" href="https://bzyy0t.lol/free-starter-pack.pdf">download free</a>
+            <p class="buy-flow">instant download. no email, no DM needed.</p>
+          </div>
+        </article>
 
-      <!-- $8 -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">start here — $8 entry</span><span class="badge">7 days</span></div>
-          <h3>start today <span class="sub">— 7-day discipline reset</span></h3>
-          <p class="product-desc">7 days, one focus a day. no 90-day promise, no overwhelm — a reset you can actually finish. built for the person who keeps saying "tomorrow."</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>7 daily focuses</li><li>daily checklists</li><li>habit tracker</li><li>end-of-week review</li><li>kickoff + daily audio briefings</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$8</span><span class="price-was">$15</span></div>
-          <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/bJecMXgXj5bwg2X20XeQM00">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+        <!-- $1 just start -->
+        <article class="product" id="p-just">
+          <div>
+            <div class="product-top"><span class="product-kicker">the $1 first day — one day, not a program</span><span class="badge">1 day</span></div>
+            <h3>just start <span class="sub">— the $1 first day</span></h3>
+            <p class="product-desc">one single day, scripted hour by hour — the night-before setup, the wake block, the one hard thing, the scorecard to prove it.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>the one-day blueprint — your day, hour by hour</li><li>the 5 non-negotiables + fixes when the day goes sideways</li><li>printable daily scorecard — score every day out of 10</li><li>kickoff briefing — press play when the alarm goes off</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$1</span><span class="price-was">$5</span></div>
+            <p class="price-note">launch price — cheaper than the coffee</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/cNibIT5eB0Vg5oj6hdeQM09">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
 
-      <!-- $19 -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">mindset — core lessons</span></div>
-          <h3>mindset files</h3>
-          <p class="product-desc">the core lessons on perspective and discipline. read it in one sitting, use it the same day. every lesson ends with something to do — not just something to read.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>perspective lessons</li><li>discipline lessons</li><li>journal action per lesson</li><li>daily mindset prompts</li><li>audio lesson for every file</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$19</span><span class="price-was">$29</span></div>
-          <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/9B67sDayVgUe7wr495eQM01">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+        <!-- $5 day one -->
+        <article class="product" id="p-dayone">
+          <div>
+            <div class="product-top"><span class="product-kicker">the coached run — 3 days</span><span class="badge">3 days</span></div>
+            <h3>day one <span class="sub">— the 3-day lock-in</span></h3>
+            <p class="product-desc">the free files give you the outline — day one gives you the coaching. exact protocol per day, fixes for when you slip, a score that tells the truth.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>the full day-by-day protocol — phone cage, room rebuild, deep-work block</li><li>per-day fixes for when you slip</li><li>scored 15-box tracker + day-3 review</li><li>kickoff + day-3 audio briefings</li><li>ends by setting your 7-day standard</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$5</span><span class="price-was">$25</span></div>
+            <p class="price-note">80% off — launch price</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/14A5kvbCZ6fAdUP0WTeQM06">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
 
-      <!-- $39 -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">faceless growth — build in private</span></div>
-          <h3>faceless growth playbook</h3>
-          <p class="product-desc">how this page actually grew — no face, no copying anybody. real photos, short captions, the same rhythm every week. the whole system, written down.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>content pillars</li><li>real-photo style guide</li><li>captions system</li><li>stories system</li><li>posting rhythm</li><li>audio breakdowns + hook/caption sheets</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$39</span><span class="price-was">$59</span></div>
-          <p class="price-note">launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/fZuaEPayV5bw4kfbBxeQM02">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+        <!-- $8 -->
+        <article class="product" id="p-start">
+          <div>
+            <div class="product-top"><span class="product-kicker">start here — $8 entry</span><span class="badge">7 days</span></div>
+            <h3>start today <span class="sub">— 7-day discipline reset</span></h3>
+            <p class="product-desc">7 days, one focus a day. no 90-day promise, no overwhelm — a reset you can actually finish. built for the person who keeps saying "tomorrow."</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>7 daily focuses</li><li>daily checklists</li><li>habit tracker</li><li>end-of-week review</li><li>kickoff + daily audio briefings</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$8</span><span class="price-was">$15</span></div>
+            <p class="price-note">launch price</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/bJecMXgXj5bwg2X20XeQM00">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
+      </div>
 
-      <!-- $79 flagship -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">flagship — the full system</span><span class="badge badge-fill">most complete</span></div>
-          <h3>ground up <span class="sub">— the full system</span></h3>
-          <p class="product-desc">everything in one place. start with an honest audit of where you are, build discipline that holds when motivation doesn't, lock the daily mindset in, build the faceless brand, make your first money online — and play the 12-month game instead of chasing quick wins.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>the audit</li><li>discipline systems</li><li>daily mindset</li><li>the faceless brand</li><li>first income online</li><li>the 12-month long game</li><li>workbook exercises included</li><li>full audio walkthroughs</li>
-            </ul>
-          </details>
+      <!-- GROUP 2 — BUILD -->
+      <div class="group">
+        <div class="group-head">
+          <span class="group-kicker">chapter 02 — build</span>
+          <h3>the systems</h3>
+          <p>the mindset, the faceless playbook, and the full system — the stuff that compounds.</p>
         </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$79</span><span class="price-was">$129</span></div>
-          <p class="price-note">launch price</p>
-          <a class="buy-btn" href="https://buy.stripe.com/fZubIT7mJ33o03Z6hdeQM03">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
 
-      <!-- $149 bundle -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">bundle — everything, one price</span><span class="badge">all-in-one</span></div>
-          <h3>everything bundle</h3>
-          <p class="product-desc">every course in one download — Day One included — plus the Templates Pack, so you're not building your own trackers from scratch at midnight.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>Day One ($5)</li><li>Start Today ($8)</li><li>Mindset Files ($19)</li><li>Faceless Growth Playbook ($39)</li><li>Ground Up ($79)</li><li>Templates Pack included</li><li>the full audio pack — every tier's audio</li>
-            </ul>
-          </details>
-          <p class="product-desc" style="margin-top:10px;font-size:14px">Templates Pack: habit tracker, daily planner, content calendar, weekly review.</p>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$149</span><span class="price-was">$229</span></div>
-          <p class="price-note">launch price — the courses run $150 bought separately, and the Templates Pack is bundle-only</p>
-          <a class="buy-btn" href="https://buy.stripe.com/cNifZ9cH347sbMHgVReQM04">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+        <!-- $19 -->
+        <article class="product" id="p-mindset">
+          <div>
+            <div class="product-top"><span class="product-kicker">mindset — core lessons</span></div>
+            <h3>mindset files</h3>
+            <p class="product-desc">the core lessons on perspective and discipline. read it in one sitting, use it the same day — every lesson ends with something to do.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>perspective lessons</li><li>discipline lessons</li><li>journal action per lesson</li><li>daily mindset prompts</li><li>audio lesson for every file</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$19</span><span class="price-was">$29</span></div>
+            <p class="price-note">launch price</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/9B67sDayVgUe7wr495eQM01">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
 
-      <!-- $250 inner circle -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">top tier — not for everybody</span><span class="badge badge-fill">inner circle</span></div>
-          <h3>inner circle</h3>
-          <p class="product-desc">everything in the bundle, plus everything i release for the next 12 months — no re-buying. private channel in the discord, priority replies in my DMs. for the ones playing the long game.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>everything in the Bundle</li><li>every product for next 12 months</li><li>private Inner Circle Discord channel</li><li>priority DM replies</li><li>inner-circle-only audio debriefs</li>
-            </ul>
-          </details>
+        <!-- $39 -->
+        <article class="product" id="p-playbook">
+          <div>
+            <div class="product-top"><span class="product-kicker">faceless growth — build in private</span></div>
+            <h3>faceless growth playbook</h3>
+            <p class="product-desc">how this page actually grew — no face, no filming, no copying anybody. the whole system, written down.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>content pillars</li><li>real-photo style guide</li><li>captions system</li><li>stories system</li><li>posting rhythm</li><li>audio breakdowns + hook/caption sheets</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$39</span><span class="price-was">$59</span></div>
+            <p class="price-note">launch price</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/fZuaEPayV5bw4kfbBxeQM02">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
+
+        <!-- $79 flagship -->
+        <article class="product" id="p-groundup">
+          <div>
+            <div class="product-top"><span class="product-kicker">flagship — the full system</span><span class="badge badge-fill">most complete</span></div>
+            <h3>ground up <span class="sub">— the full system</span></h3>
+            <p class="product-desc">everything in one place — the honest audit, discipline that holds, the daily mindset, the faceless brand, first income online, and the 12-month game.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>the audit</li><li>discipline systems</li><li>daily mindset</li><li>the faceless brand</li><li>first income online</li><li>the 12-month long game</li><li>workbook exercises included</li><li>full audio walkthroughs</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$79</span><span class="price-was">$129</span></div>
+            <p class="price-note">launch price</p>
+            <a class="buy-btn" href="https://buy.stripe.com/fZubIT7mJ33o03Z6hdeQM03">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- GROUP 3 — ALL IN -->
+      <div class="group">
+        <div class="group-head">
+          <span class="group-kicker">chapter 03 — all in</span>
+          <h3>for the serious</h3>
+          <p>everything at once, or everything forever. not for everybody.</p>
         </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$250</span><span class="price-was">$399</span></div>
-          <p class="price-note">launch price</p>
-          <a class="buy-btn" href="https://buy.stripe.com/4gMcMXdL7avQ2c7dJFeQM05">buy — instant download</a>
-          <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
-        </div>
-      </article>
+
+        <!-- $149 bundle -->
+        <article class="product" id="p-bundle">
+          <div>
+            <div class="product-top"><span class="product-kicker">bundle — everything, one price</span><span class="badge">all-in-one</span></div>
+            <h3>everything bundle</h3>
+            <p class="product-desc">every course in one download — Day One included — plus the Templates Pack, so you're not building your own trackers from scratch at midnight.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>Day One ($5)</li><li>Start Today ($8)</li><li>Mindset Files ($19)</li><li>Faceless Growth Playbook ($39)</li><li>Ground Up ($79)</li><li>Templates Pack included</li><li>the full audio pack — every tier's audio</li>
+              </ul>
+              <p class="fold-note">Templates Pack: habit tracker, daily planner, content calendar, weekly review.</p>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$149</span><span class="price-was">$229</span></div>
+            <p class="price-note">launch price — the courses run $150 bought separately, and the Templates Pack is bundle-only</p>
+            <a class="buy-btn" href="https://buy.stripe.com/cNifZ9cH347sbMHgVReQM04">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
+
+        <!-- $250 inner circle -->
+        <article class="product" id="p-inner">
+          <div>
+            <div class="product-top"><span class="product-kicker">top tier — not for everybody</span><span class="badge badge-fill">inner circle</span></div>
+            <h3>inner circle</h3>
+            <p class="product-desc">everything in the bundle, plus everything i release for the next 12 months — no re-buying. private channel, priority replies. for the ones playing the long game.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>everything in the Bundle</li><li>every product for next 12 months</li><li>private Inner Circle Discord channel</li><li>priority DM replies</li><li>inner-circle-only audio debriefs</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$250</span><span class="price-was">$399</span></div>
+            <p class="price-note">launch price</p>
+            <a class="buy-btn" href="https://buy.stripe.com/4gMcMXdL7avQ2c7dJFeQM05">buy — instant download</a>
+            <p class="buy-flow">pay by card. your download starts the second it goes through.</p>
+          </div>
+        </article>
+      </div>
 
       <div class="bundle-note">
         <p><strong>can't decide?</strong> $5 if you need a real first step this week. $79 if you want the whole system in one go. the bundle if you're not planning on stopping.</p>
         <a class="btn btn-ghost" href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener" style="min-height:48px">questions? DM me ↗</a>
       </div>
 
-      <div style="margin-top:48px">
-        <div class="section-head" style="margin-bottom:8px"><h2 style="font-size:24px">or stay locked in — monthly</h2></div>
-        <p style="color:var(--text-2);font-size:15px;margin-bottom:20px">one-time courses end. a membership keeps you in the room. cancel anytime — no lock-in, no hard feelings.</p>
+      <!-- GROUP 4 — MONTHLY -->
+      <div class="group">
+        <div class="group-head">
+          <span class="group-kicker">chapter 04 — monthly</span>
+          <h3>stay in the room</h3>
+          <p>one-time courses end. a membership keeps you in the room. cancel anytime — no lock-in, no hard feelings.</p>
+        </div>
+
+        <!-- insider $12/mo -->
+        <article class="product" id="p-insider">
+          <div>
+            <div class="product-top"><span class="product-kicker">membership — monthly</span><span class="badge">monthly</span></div>
+            <h3>insider <span class="sub">— $12/month</span></h3>
+            <p class="product-desc">the private room — a members-only channel, one exclusive drop every month you can't buy anywhere else, first access to everything new.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>private Insiders Discord channel</li><li>1 exclusive drop every month (PDF + audio)</li><li>early access to new releases</li><li>cancel anytime</li>
+              </ul>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$12</span><span class="price-was">$20</span></div>
+            <p class="price-note">per month — launch price</p>
+            <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/aFa7sD7mJbzUdUP9tpeQM07">join — monthly</a>
+            <p class="buy-flow">pay by card. access steps land right after payment.</p>
+          </div>
+        </article>
+
+        <!-- all access $35/mo -->
+        <article class="product" id="p-allaccess">
+          <div>
+            <div class="product-top"><span class="product-kicker">membership — unlocks monthly</span><span class="badge badge-fill">best value</span></div>
+            <h3>all access pass <span class="sub">— $35/month</span></h3>
+            <p class="product-desc">the whole library, unlocked one step a month so the price stays honest. want everything today instead? that's the bundle above.</p>
+            <details class="includes-fold">
+              <summary>what's inside</summary>
+              <ul class="product-includes">
+                <li>month 1: Day One + Start Today + Templates Pack</li><li>month 2: Mindset Files</li><li>month 3: Faceless Growth Playbook</li><li>month 4: Ground Up — full shelf unlocked</li><li>private Insiders Discord channel</li><li>every new drop included</li><li>cancel anytime — access runs to the end of your month</li>
+              </ul>
+              <p class="fold-note">this is the monthly road to the same shelf, with the community included from day one.</p>
+            </details>
+          </div>
+          <div class="product-side">
+            <div class="price-row"><span class="price-now rainbow-text">$35</span><span class="price-was">$59</span></div>
+            <p class="price-note">per month — full shelf by month 4 ($140 paid vs $149 bundle)</p>
+            <a class="buy-btn" href="https://buy.stripe.com/8x2dR1gXjeM65oj6hdeQM08">join — monthly</a>
+            <p class="buy-flow">pay by card. access steps land right after payment.</p>
+          </div>
+        </article>
       </div>
 
-      <!-- insider $12/mo -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">membership — monthly</span><span class="badge">monthly</span></div>
-          <h3>insider <span class="sub">— $12/month</span></h3>
-          <p class="product-desc">the private room. a members-only channel in the discord, one exclusive drop every month you can't buy anywhere else, and first access to everything new before it goes public.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>private Insiders Discord channel</li><li>1 exclusive drop every month (PDF + audio)</li><li>early access to new releases</li><li>cancel anytime</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$12</span><span class="price-was">$20</span></div>
-          <p class="price-note">per month — launch price</p>
-          <a class="buy-btn buy-btn-outline" href="https://buy.stripe.com/aFa7sD7mJbzUdUP9tpeQM07">join — monthly</a>
-          <p class="buy-flow">pay by card. access steps land right after payment.</p>
-        </div>
-      </article>
-
-      <!-- all access $35/mo -->
-      <article class="product">
-        <div>
-          <div class="product-top"><span class="product-kicker">membership — unlocks monthly</span><span class="badge badge-fill">best value</span></div>
-          <h3>all access pass <span class="sub">— $35/month</span></h3>
-          <p class="product-desc">the whole library, unlocked one step a month so the price stays honest — no paying $35 once and walking off with the whole shelf. want everything today instead? that's the bundle above. this is the monthly road to the same shelf, with the community included from day one.</p>
-          <details class="includes-fold">
-            <summary>what's inside</summary>
-            <ul class="product-includes">
-              <li>month 1: Day One + Start Today + Templates Pack</li><li>month 2: Mindset Files</li><li>month 3: Faceless Growth Playbook</li><li>month 4: Ground Up — full shelf unlocked</li><li>private Insiders Discord channel</li><li>every new drop included</li><li>cancel anytime — access runs to the end of your month</li>
-            </ul>
-          </details>
-        </div>
-        <div class="product-side">
-          <div class="price-row"><span class="price-now rainbow-text">$35</span><span class="price-was">$59</span></div>
-          <p class="price-note">per month — full shelf by month 4 ($140 paid vs $149 bundle)</p>
-          <a class="buy-btn" href="https://buy.stripe.com/8x2dR1gXjeM65oj6hdeQM08">join — monthly</a>
-          <p class="buy-flow">pay by card. access steps land right after payment.</p>
-        </div>
-      </article>
-
-      <div style="margin-top:40px">
+      <div style="margin-top:48px">
         <div class="section-head" style="margin-bottom:20px"><h2 style="font-size:24px">how it works</h2></div>
         <div class="steps">
           <div class="step"><b>01</b><h4>pick your tier</h4><p>start at $1 or go straight to the full system. pick where you actually are — not where you wish you were.</p></div>
@@ -809,7 +876,6 @@
     </div>
     <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
   </footer>
-</div>
 </div>
 <script>
 (function(){
