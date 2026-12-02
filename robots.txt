@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bzyy0t.lol/sitemap.xml
