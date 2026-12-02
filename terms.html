@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QSBMZ9GQ8C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QSBMZ9GQ8C');
+</script>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="bzyy0t — terms of service. what you're buying, what it is, and what it isn't. plain language." />
+<link rel="icon" href="data:," />
+<title>bzyy0t — terms of service.</title>
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f5f5f4;
+    --text:#0a0a0a;
+    --text-2:#525252;
+    --text-3:#737373;
+    --line:#e5e5e5;
+    --line-strong:#0a0a0a;
+    --btn-bg:#0a0a0a;
+    --btn-text:#ffffff;
+    --btn-outline:#0a0a0a;
+    --card:#ffffff;
+    --tag-bg:#0a0a0a;
+    --tag-text:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0a0a;
+      --bg-soft:#141414;
+      --text:#fafafa;
+      --text-2:#a3a3a3;
+      --text-3:#737373;
+      --line:#262626;
+      --line-strong:#fafafa;
+      --btn-bg:#fafafa;
+      --btn-text:#0a0a0a;
+      --btn-outline:#fafafa;
+      --card:#0a0a0a;
+      --tag-bg:#fafafa;
+      --tag-text:#0a0a0a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+    overflow-wrap:break-word;
+  }
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,summary:focus-visible{
+    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
+  }
+  section[id]{scroll-margin-top:24px}
+
+  /* sidebar */
+  .sidebar{
+    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
+    background:#0a0a0a;color:#fafafa;
+    display:flex;flex-direction:column;
+    padding:30px 24px 26px;
+  }
+  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
+  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
+  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
+  .side-links a{
+    text-decoration:none;font-size:14.5px;color:#a3a3a3;
+    padding:9px 0;min-height:40px;display:flex;align-items:center;
+    transition:color .15s ease;
+  }
+  .side-links a:hover{color:#fafafa}
+  .side-links a.active{color:#fafafa;font-weight:600}
+  .side-links a.active::before{
+    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
+    margin-right:10px;flex:none;
+  }
+  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
+  .main{margin-left:200px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
+  @media(max-width:860px){
+    .sidebar{
+      position:static;width:auto;
+      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
+      padding:16px 20px;
+    }
+    .side-tag{display:none}
+    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
+    .side-links a{padding:8px 8px;min-height:40px}
+    .side-foot{display:none}
+    .main{margin-left:0}
+    .wrap{padding:0 20px}
+  }
+
+  /* sections */
+  .section{padding:72px 0}
+  .section-head{margin-bottom:36px}
+  .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
+  .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+
+  /* doc blocks (same rhythm as tips) */
+  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
+  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
+  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
+  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
+  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
+  .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
+
+  /* rainbow accent — a few pops only, used sparingly */
+  .rainbow-text{
+    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
+    background-size:300% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:rainbow-shift 8s linear infinite;
+  }
+  @keyframes rainbow-shift{
+    0%{background-position:0% 50%}
+    100%{background-position:300% 50%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rainbow-text{animation:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="side-logo" href="index.html">bzyy0t</a>
+  <p class="side-tag">building from the ground up.</p>
+  <nav class="side-links" aria-label="Main">
+    <a href="index.html">home</a>
+    <a href="index.html#store">the courses</a>
+    <a href="tips.html">free game</a>
+    <a href="index.html#ask">ask me</a>
+    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+  </nav>
+  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
+</aside>
+
+<div class="main">
+<div class="wrap">
+  <main>
+    <section class="section" id="terms">
+      <div class="section-head">
+        <h2>terms of service.</h2>
+        <p>what you're buying, what it is, and what it isn't. by buying or using anything on this site, you agree to these terms. last updated: december 1, 2026.</p>
+      </div>
+
+      <article class="tip">
+        <h3>what you're buying</h3>
+        <p>everything sold here is digital: pdf guides, audio files, and workbooks, delivered as an instant download right after payment. there's no physical product and nothing ships. prices are in canadian dollars (cad).</p>
+        <p>current prices are launch prices. they can change at any time — the price you pay at checkout is the price that counts, and a price change never affects something you already bought.</p>
+      </article>
+
+      <article class="tip">
+        <h3>personal use only</h3>
+        <p>your purchase is a licence for you, personally. download it, use it, work through it — that's what it's for. what you can't do: share the files or download links with anyone else, resell them, repost them, or hand them to a group. one purchase, one person. leaked files and links get access cut, and resold copies get chased down.</p>
+      </article>
+
+      <article class="tip">
+        <h3>no guarantees — read this part</h3>
+        <p>the courses are education: systems, habits, and what's actually worked for us, written down honestly. they are not a promise. nothing on this site or in any product guarantees income, followers, growth, or any specific result — anyone who sells you that is lying to you.</p>
+        <p>your results depend on your work. the material gives you the map; it can't walk it for you. nothing here is financial, legal, or medical advice either — for that, hire a professional.</p>
+      </article>
+
+      <article class="tip">
+        <h3>subscriptions — insider + all access</h3>
+        <p>insider and all access are monthly subscriptions billed through stripe until you cancel. they include access to private channels in our discord server. after you subscribe, open a ticket in the support channel with the email you paid with, and your access gets switched on — usually within 24 hours.</p>
+        <p>all access also unlocks course drops on a monthly drip: a new set of files opens each month you're subscribed, on top of everything included at signup. insider includes its own exclusive drops as they're released.</p>
+        <p>cancel anytime — through the link in your stripe receipt or by emailing us. you keep access until the end of the period you already paid for. see the <a href="refunds.html">refund policy</a> for how refunds work.</p>
+      </article>
+
+      <article class="tip">
+        <h3>community conduct</h3>
+        <p>the discord is part of the deal, so keep it decent: no spam, no scams, no harassment, no posting other people's private info, no reselling or leaking member content. breaking the basics gets you removed from the server — and removal for conduct doesn't refund a subscription.</p>
+      </article>
+
+      <article class="tip">
+        <h3>the site itself</h3>
+        <p>the free content — tips, posts, this site — is provided as-is. we work to keep it accurate and the store running, but we don't promise the site will never glitch, go down, or contain a mistake. if you spot one, tell us and we'll fix it.</p>
+        <p>our liability is kept plain and reasonable: if something goes genuinely wrong on our end, the fix is a repair, a replacement, or a refund of what you paid for that product — not open-ended damages. nothing in these terms takes away rights you have under canadian consumer law.</p>
+      </article>
+
+      <article class="tip">
+        <h3>the rest</h3>
+        <p>these terms are governed by the laws of ontario and canada. if a term here is ever found unenforceable, the rest still stand. we can update these terms — the version on this page is the current one, and changes apply going forward, not backwards.</p>
+        <p>questions: <a href="mailto:contact@bzyy0t.lol">contact@bzyy0t.lol</a>.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
+        <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+        <a href="privacy.html">privacy</a>
+        <a href="terms.html">terms</a>
+        <a href="refunds.html">refunds</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
+  </footer>
+</div>
+</div>
+</body>
+</html>

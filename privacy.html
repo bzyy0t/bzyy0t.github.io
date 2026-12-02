@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QSBMZ9GQ8C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QSBMZ9GQ8C');
+</script>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="bzyy0t — privacy policy. what this site collects, why, and what happens to it. plain language." />
+<link rel="icon" href="data:," />
+<title>bzyy0t — privacy policy.</title>
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f5f5f4;
+    --text:#0a0a0a;
+    --text-2:#525252;
+    --text-3:#737373;
+    --line:#e5e5e5;
+    --line-strong:#0a0a0a;
+    --btn-bg:#0a0a0a;
+    --btn-text:#ffffff;
+    --btn-outline:#0a0a0a;
+    --card:#ffffff;
+    --tag-bg:#0a0a0a;
+    --tag-text:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0a0a;
+      --bg-soft:#141414;
+      --text:#fafafa;
+      --text-2:#a3a3a3;
+      --text-3:#737373;
+      --line:#262626;
+      --line-strong:#fafafa;
+      --btn-bg:#fafafa;
+      --btn-text:#0a0a0a;
+      --btn-outline:#fafafa;
+      --card:#0a0a0a;
+      --tag-bg:#fafafa;
+      --tag-text:#0a0a0a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+    overflow-wrap:break-word;
+  }
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,summary:focus-visible{
+    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
+  }
+  section[id]{scroll-margin-top:24px}
+
+  /* sidebar */
+  .sidebar{
+    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
+    background:#0a0a0a;color:#fafafa;
+    display:flex;flex-direction:column;
+    padding:30px 24px 26px;
+  }
+  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
+  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
+  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
+  .side-links a{
+    text-decoration:none;font-size:14.5px;color:#a3a3a3;
+    padding:9px 0;min-height:40px;display:flex;align-items:center;
+    transition:color .15s ease;
+  }
+  .side-links a:hover{color:#fafafa}
+  .side-links a.active{color:#fafafa;font-weight:600}
+  .side-links a.active::before{
+    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
+    margin-right:10px;flex:none;
+  }
+  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
+  .main{margin-left:200px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
+  @media(max-width:860px){
+    .sidebar{
+      position:static;width:auto;
+      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
+      padding:16px 20px;
+    }
+    .side-tag{display:none}
+    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
+    .side-links a{padding:8px 8px;min-height:40px}
+    .side-foot{display:none}
+    .main{margin-left:0}
+    .wrap{padding:0 20px}
+  }
+
+  /* sections */
+  .section{padding:72px 0}
+  .section-head{margin-bottom:36px}
+  .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
+  .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
+
+  /* doc blocks (same rhythm as tips) */
+  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
+  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
+  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
+  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
+  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
+  .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
+
+  /* rainbow accent — a few pops only, used sparingly */
+  .rainbow-text{
+    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
+    background-size:300% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:rainbow-shift 8s linear infinite;
+  }
+  @keyframes rainbow-shift{
+    0%{background-position:0% 50%}
+    100%{background-position:300% 50%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rainbow-text{animation:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="side-logo" href="index.html">bzyy0t</a>
+  <p class="side-tag">building from the ground up.</p>
+  <nav class="side-links" aria-label="Main">
+    <a href="index.html">home</a>
+    <a href="index.html#store">the courses</a>
+    <a href="tips.html">free game</a>
+    <a href="index.html#ask">ask me</a>
+    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+  </nav>
+  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
+</aside>
+
+<div class="main">
+<div class="wrap">
+  <main>
+    <section class="section" id="privacy">
+      <div class="section-head">
+        <h2>privacy policy.</h2>
+        <p>what this site collects, why, and what happens to it. plain language, no games. last updated: december 1, 2026.</p>
+      </div>
+
+      <article class="tip">
+        <h3>the short version</h3>
+        <p>this site collects as little as it can run on. your email if you hand it over, basic usage data so we know what's working, and payment info that goes straight to stripe — never to us. your personal info is never sold. not to advertisers, not to data brokers, not to anyone.</p>
+      </article>
+
+      <article class="tip">
+        <h3>email — the newsletter</h3>
+        <p>if you sign up for the free game newsletter, your email address goes to brevo, the service that sends the emails. it's used for one thing: sending you the newsletter you asked for, about once every 2 weeks. every email has an unsubscribe link at the bottom — one click and you're out, no questions, no hard feelings.</p>
+        <p>we follow canada's anti-spam law (casl): you only get the newsletter if you signed up for it, and you can leave anytime.</p>
+      </article>
+
+      <article class="tip">
+        <h3>email — the question form</h3>
+        <p>if you send a question through the form on this site, it runs through web3forms and lands in our inbox as a regular email. your name, email, and message are used to read your question and answer it. that's it — form submissions don't get added to the newsletter list or used for marketing.</p>
+      </article>
+
+      <article class="tip">
+        <h3>analytics + cookies</h3>
+        <p>this site uses google analytics (ga4) to understand how people use it — pages visited, roughly where visitors are located, what device they're on, how long they stay. it's aggregate usage data, used to make the site and the content better. it doesn't tell us who you are.</p>
+        <p>google analytics sets cookies in your browser to do this. you can block or delete cookies anytime in your browser settings — the site still works. you can also use google's analytics opt-out add-on if you want out across every site that uses it.</p>
+      </article>
+
+      <article class="tip">
+        <h3>payments</h3>
+        <p>all payments are processed by stripe. when you buy something, your card details go directly to stripe — they are never typed into, stored on, or seen by this site. stripe shares back the basics we need to run the order: your email, what you bought, and whether the payment went through.</p>
+      </article>
+
+      <article class="tip">
+        <h3>delivery</h3>
+        <p>products are digital. after payment, you're redirected to a google drive download link for your files. google drive serves the download; we don't get a report of what you do with the files after that.</p>
+      </article>
+
+      <article class="tip">
+        <h3>subscriptions + discord</h3>
+        <p>insider and all access include access to private channels in our discord server. if you join, discord handles your account under its own privacy policy, and we can see the discord username you use in the server — that's how the access gets switched on.</p>
+      </article>
+
+      <article class="tip">
+        <h3>who else touches your data</h3>
+        <p>only the services named on this page, and only to do their job: brevo (newsletter email), web3forms (question form), google analytics (usage data), stripe (payments), google drive (file delivery), and discord (community access). nobody else. no selling, no renting, no "partners" getting your info for their own marketing.</p>
+      </article>
+
+      <article class="tip">
+        <h3>your rights</h3>
+        <p>your information is yours. under canadian privacy law (pipeda), you can ask what personal info we hold about you, ask for it to be corrected, or ask for it to be deleted — including your newsletter signup and your form submissions. email <a href="mailto:contact@bzyy0t.lol">contact@bzyy0t.lol</a> and it gets handled. no forms, no runaround.</p>
+      </article>
+
+      <article class="tip">
+        <h3>changes</h3>
+        <p>if this policy changes, the new version goes up on this page with a new date at the top. if it's a big change, newsletter subscribers hear about it by email.</p>
+        <p>questions about any of this: <a href="mailto:contact@bzyy0t.lol">contact@bzyy0t.lol</a>.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
+        <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
+        <a href="privacy.html">privacy</a>
+        <a href="terms.html">terms</a>
+        <a href="refunds.html">refunds</a>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
+  </footer>
+</div>
+</div>
+</body>
+</html>
