@@ -15,6 +15,8 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="bzyy0t — building from the ground up. discipline, mindset, faceless growth. not for everybody." />
 <link rel="canonical" href="https://bzyy0t.lol/" />
+<link rel="preconnect" href="https://buy.stripe.com" />
+<link rel="dns-prefetch" href="https://buy.stripe.com" />
 <meta property="og:title" content="bzyy0t — building from the ground up." />
 <meta property="og:description" content="bzyy0t — building from the ground up. discipline, mindset, faceless growth. not for everybody." />
 <meta property="og:type" content="website" />
@@ -294,7 +296,7 @@
   .includes-fold{margin-top:12px}
   .includes-fold summary{
     cursor:pointer;list-style:none;color:var(--text-3);font-size:13.5px;font-weight:600;
-    display:inline-flex;align-items:center;padding:6px 0;min-height:36px;
+    display:inline-flex;align-items:center;padding:6px 0;min-height:44px;
   }
   .includes-fold summary::-webkit-details-marker{display:none}
   .includes-fold summary:hover{color:var(--text)}
@@ -538,9 +540,56 @@
     .rainbow-text{animation:none}
     html{scroll-behavior:auto}
   }
+
+  /* ——— ux micro-interaction pass (dec 2026) ———
+     pulse-to-confirm · expand-in-place · crossfade-blur state swaps ·
+     masked scroll reveals · staged focus · fitts-sized targets · doherty-fast feedback.
+     all motion subtle, <=450ms, and off under prefers-reduced-motion. */
+  a,button,summary{touch-action:manipulation}
+  .buy-btn{transition:transform .12s ease,background-color .12s ease,color .12s ease,border-color .12s ease}
+  .buy-btn:active{transform:scale(.98)}
+
+  /* pulse to confirm — one soft ring on commit actions; success states pop once */
+  @keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(140,140,140,.45)}100%{box-shadow:0 0 0 14px rgba(140,140,140,0)}}
+  .pulse-ring{animation:pulseRing .32s ease-out}
+  @keyframes confirmPop{0%{transform:scale(.96);opacity:.3}55%{transform:scale(1.03);opacity:1}100%{transform:scale(1);opacity:1}}
+  .confirm-pop{animation:confirmPop .32s ease-out}
+
+  /* expand the same element — folds settle open in place instead of jumping */
+  @keyframes foldIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+  details[open ] > *:not(summary){animation:foldIn .22s ease-out}
+  /* icon state change — the fold marker rotates + to x; a blur tap mid-press crossfades it */
+  .faq summary::after,.includes-fold summary::after,.honest-fold summary::after{
+    content:"+";flex:none;display:inline-block;margin-left:auto;padding-left:14px;
+    font-weight:600;transition:transform .18s ease,filter .18s ease,opacity .18s ease;
+  }
+  .includes-fold summary::after,.honest-fold summary::after{margin-left:10px;padding-left:0}
+  details[open ] > summary::after{transform:rotate(45deg)}
+  details > summary:active::after{filter:blur(1.5px);opacity:.5}
+  /* countdown digits crossfade with blur when the value changes */
+  @keyframes tickSwap{0%{opacity:.15;filter:blur(3px)}100%{opacity:1;filter:blur(0)}}
+  .tick{animation:tickSwap .25s ease-out}
+
+  /* reveal with masks — sections wipe in under a mask on scroll (JS-gated: no JS, nothing hidden) */
+  html.js .reveal{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(10px);
+    transition:opacity .45s ease,clip-path .45s ease,transform .45s ease}
+  html.js .reveal.in{opacity:1;clip-path:inset(0 0 0 0);transform:none}
+  .steps .reveal:nth-child(2),.mindset .reveal:nth-child(2){transition-delay:.06s}
+  .steps .reveal:nth-child(3),.mindset .reveal:nth-child(3){transition-delay:.12s}
+
+  /* stage the focus — the ladder's entry step carries the visual weight, the rest stay quiet */
+  .path-step.is-start{background:var(--bg-soft);box-shadow:inset 3px 0 0 var(--line-strong)}
+  .path-step.is-start .path-name{font-weight:800}
+
+  @media (prefers-reduced-motion: reduce){
+    .pulse-ring,.confirm-pop,.tick,details[open ] > *:not(summary){animation:none}
+    html.js .reveal{opacity:1;clip-path:none;transform:none;transition:none}
+    .buy-btn,.faq summary::after,.includes-fold summary::after,.honest-fold summary::after{transition:none}
+  }
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 <header class="topbar">
   <a class="top-logo" href="index.html">bzyy0t</a>
   <nav class="top-links" aria-label="Main">
@@ -631,7 +680,7 @@
       </div>
       <nav class="path" aria-label="the ladder">
         <a class="path-step" href="#p-free"><span class="path-num">00</span><span class="path-main"><span class="path-name">the free files</span><span class="path-desc">the outline — see if the standard fits you</span></span><span class="path-price rainbow-text">$0</span></a>
-        <a class="path-step" href="#p-just"><span class="path-num">01</span><span class="path-main"><span class="path-name">just start</span><span class="path-desc">the $1 first day — one day, fully scripted</span></span><span class="path-price rainbow-text">$1</span></a>
+        <a class="path-step is-start" href="#p-just"><span class="path-num">01</span><span class="path-main"><span class="path-name">just start</span><span class="path-desc">the $1 first day — one day, fully scripted</span></span><span class="path-price rainbow-text">$1</span></a>
         <a class="path-step" href="#p-dayone"><span class="path-num">02</span><span class="path-main"><span class="path-name">day one</span><span class="path-desc">the coached 3-day lock-in</span></span><span class="path-price rainbow-text">$5</span></a>
         <a class="path-step" href="#p-start"><span class="path-num">03</span><span class="path-main"><span class="path-name">start today</span><span class="path-desc">the 7-day discipline reset</span></span><span class="path-price rainbow-text">$8</span></a>
         <a class="path-step" href="#p-mindset"><span class="path-num">04</span><span class="path-main"><span class="path-name">mindset files</span><span class="path-desc">the core lessons</span></span><span class="path-price rainbow-text">$19</span></a>
@@ -1080,7 +1129,11 @@
     var diff=target-nowMs;
     var h=Math.floor(diff/3600000);
     var m=Math.floor((diff%3600000)/60000);
-    cdEl.textContent=h+'h '+(m<10?'0':'')+m+'m';
+    var txt=h+'h '+(m<10?'0':'')+m+'m';
+    if(cdEl.textContent!==txt){
+      cdEl.textContent=txt;
+      cdEl.classList.remove('tick'); void cdEl.offsetWidth; cdEl.classList.add('tick');
+    }
     if(whenEl){whenEl.textContent=isToday?"today's":"tomorrow's";}
   }
   tick();
@@ -1094,10 +1147,13 @@
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var status=document.getElementById('ask-status');
+    var btn=form.querySelector('button[type="submit"]');
+    if(btn){ btn.disabled=true; btn.textContent='sending…'; }
     function showSuccess(){
-      form.innerHTML="<p class=\"ask-done\">sent. i'll get back to you — check your email.</p>";
+      form.innerHTML="<p class=\"ask-done confirm-pop\">sent. i'll get back to you — check your email.</p>";
     }
     function showFail(){
+      if(btn){ btn.disabled=false; btn.textContent='send it'; }
       status.hidden=false;
       status.innerHTML="didn't go through — grab me in the <a href=\"https://discord.gg/SCJSWvHR55\" target=\"_blank\" rel=\"noopener\">discord</a> instead.";
     }
@@ -1129,14 +1185,34 @@
 document.querySelectorAll('.egg-form').forEach(function(f){
   f.addEventListener('submit',function(e){
     e.preventDefault();
+    var btn=f.querySelector('button');
+    if(btn){ btn.disabled=true; btn.textContent='joining…'; }
     fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f))})
       .then(function(r){
-        if(r.ok){ f.hidden=true; var s=f.parentElement.querySelector('.egg-status'); if(s){s.hidden=false;} }
+        if(r.ok){ f.hidden=true; var s=f.parentElement.querySelector('.egg-status'); if(s){s.hidden=false; s.classList.add('confirm-pop');} }
         else{ f.submit(); }
       })
       .catch(function(){ f.submit(); });
   });
 });
+</script>
+<script>
+/* ux pass — pulse on commit clicks + masked reveals on scroll */
+(function(){
+  document.querySelectorAll('.buy-btn,.hero .btn-solid').forEach(function(b){
+    b.addEventListener('click',function(){
+      b.classList.remove('pulse-ring'); void b.offsetWidth; b.classList.add('pulse-ring');
+    });
+  });
+  if(!('IntersectionObserver' in window)){ return; }
+  var els=document.querySelectorAll('.section-head,.store-intro,.path,.product,.step,.mindset-item,.bundle-note,.honest,.teaser,.faq details');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
+})();
 </script>
 </body>
 </html>
