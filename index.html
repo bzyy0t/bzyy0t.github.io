@@ -1211,6 +1211,18 @@ document.querySelectorAll('.egg-form').forEach(function(f){
       if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
     });
   },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+  function sweep(){
+    els.forEach(function(el){
+      if(el.classList.contains('in')){ return; }
+      var r=el.getBoundingClientRect();
+      if(r.top < window.innerHeight * 0.94 && r.bottom > 0){ el.classList.add('in'); io.unobserve(el); }
+    });
+  }
+  setTimeout(sweep, 1200);
+  var ticking=false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){ ticking=true; setTimeout(function(){ sweep(); ticking=false; }, 120); }
+  }, {passive:true});
   els.forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
 })();
 </script>
