@@ -20,199 +20,37 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://bzyy0t.lol/tips.html" />
 <meta property="og:site_name" content="bzyy0t" />
-<meta property="og:image" content="https://bzyy0t.lol/icon.webp" />
-<meta property="og:image:width" content="256" />
-<meta property="og:image:height" content="256" />
+<meta property="og:image" content="https://bzyy0t.lol/og.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="bzyy0t — free game." />
 <meta name="twitter:description" content="bzyy0t — free game. one tip a day on discipline, mindset, and building from zero. no fluff." />
-<meta name="twitter:image" content="https://bzyy0t.lol/icon.webp" />
-<link rel="icon" href="data:," />
+<meta name="twitter:image" content="https://bzyy0t.lol/og.png" />
+<link rel="icon" href="icon.webp" type="image/webp" />
+<link rel="apple-touch-icon" href="icon.webp" />
 <title>bzyy0t — free game.</title>
-<style>
-  :root{
-    --bg:#ffffff;
-    --bg-soft:#f5f5f4;
-    --text:#0a0a0a;
-    --text-2:#525252;
-    --text-3:#737373;
-    --line:#e5e5e5;
-    --line-strong:#0a0a0a;
-    --btn-bg:#0a0a0a;
-    --btn-text:#ffffff;
-    --btn-outline:#0a0a0a;
-    --card:#ffffff;
-    --tag-bg:#0a0a0a;
-    --tag-text:#ffffff;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0a0a0a;
-      --bg-soft:#141414;
-      --text:#fafafa;
-      --text-2:#a3a3a3;
-      --text-3:#737373;
-      --line:#262626;
-      --line-strong:#fafafa;
-      --btn-bg:#fafafa;
-      --btn-text:#0a0a0a;
-      --btn-outline:#fafafa;
-      --card:#0a0a0a;
-      --tag-bg:#fafafa;
-      --tag-text:#0a0a0a;
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.5;
-    overflow-wrap:break-word;
-  }
-  a{color:inherit}
-  a:focus-visible,button:focus-visible,summary:focus-visible{
-    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
-  }
-  section[id]{scroll-margin-top:24px}
-
-  /* sidebar */
-  .sidebar{
-    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
-    background:#0a0a0a;color:#fafafa;
-    display:flex;flex-direction:column;
-    padding:30px 24px 26px;
-  }
-  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
-  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
-  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
-  .side-links a{
-    text-decoration:none;font-size:14.5px;color:#a3a3a3;
-    padding:9px 0;min-height:40px;display:flex;align-items:center;
-    transition:color .15s ease;
-  }
-  .side-links a:hover{color:#fafafa}
-  .side-links a.active{color:#fafafa;font-weight:600}
-  .side-links a.active::before{
-    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
-    margin-right:10px;flex:none;
-  }
-  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
-  .main{margin-left:200px}
-  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
-  @media(max-width:860px){
-    .sidebar{
-      position:static;width:auto;
-      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
-      padding:16px 20px;
-    }
-    .side-tag{display:none}
-    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
-    .side-links a{padding:8px 8px;min-height:40px}
-    .side-foot{display:none}
-    .main{margin-left:0}
-    .wrap{padding:0 20px}
-  }
-
-  /* sections */
-  .section{padding:72px 0}
-  .section-head{margin-bottom:36px}
-  .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
-  .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
-
-  /* tips */
-  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
-  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
-  .tip .tip-date{font-size:12px;letter-spacing:.12em;color:var(--text-3);font-weight:700;margin-bottom:8px}
-  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
-
-  /* store teaser */
-  .teaser{border-top:1px solid var(--line-strong);padding:28px 0 4px}
-  .teaser h2{font-size:26px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
-  .teaser p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
-  .teaser a{
-    display:inline-flex;align-items:center;min-height:48px;margin-top:14px;
-    font-size:15px;font-weight:700;text-transform:lowercase;text-underline-offset:4px;
-  }
-
-  footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
-  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
-  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
-  .footer-links a{padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
-
-  /* newsletter easter egg */
-  .egg{border-top:1px solid var(--line);padding:20px 0 0;max-width:560px}
-  .egg summary{cursor:pointer;list-style:none;color:var(--text-3);font-size:14px;font-weight:600;letter-spacing:.02em}
-  .egg summary::-webkit-details-marker{display:none}
-  .egg summary:hover{color:var(--text)}
-  .egg-body p{color:var(--text-2);font-size:15px;line-height:1.65;margin:14px 0 0}
-  .egg-form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-  .egg-form input[type="email"]{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:inherit;font-size:15px}
-  .egg-form input[type="email"]:focus{outline:2px solid var(--line-strong);outline-offset:1px}
-  .egg-form button{padding:14px 22px;border:1px solid var(--text);border-radius:999px;background:var(--text);color:var(--bg);font:inherit;font-size:15px;font-weight:600;cursor:pointer;min-height:48px}
-  .egg-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-  .egg .egg-status{color:var(--text);font-weight:600}
-
-  /* rainbow accent — a few pops only, used sparingly */
-  .rainbow-text{
-    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
-    background-size:300% 100%;
-    -webkit-background-clip:text;background-clip:text;
-    -webkit-text-fill-color:transparent;color:transparent;
-    animation:rainbow-shift 8s linear infinite;
-  }
-  @keyframes rainbow-shift{
-    0%{background-position:0% 50%}
-    100%{background-position:300% 50%}
-  }
-  @media (prefers-reduced-motion: reduce){
-    .rainbow-text{animation:none}
-    html{scroll-behavior:auto}
-  }
-
-  /* ——— ux micro-interaction pass (dec 2026) ———
-     pulse-to-confirm · expand-in-place · masked scroll reveals ·
-     fitts-sized targets · doherty-fast feedback. subtle, <=450ms, off under reduced motion. */
-  a,button,summary{touch-action:manipulation}
-  @keyframes confirmPop{0%{transform:scale(.96);opacity:.3}55%{transform:scale(1.03);opacity:1}100%{transform:scale(1);opacity:1}}
-  .confirm-pop{animation:confirmPop .32s ease-out}
-  @keyframes foldIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
-  details[open ] > *:not(summary){animation:foldIn .22s ease-out}
-  html.js .reveal{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(10px);
-    transition:opacity .45s ease,clip-path .45s ease,transform .45s ease}
-  html.js .reveal.in{opacity:1;clip-path:inset(0 0 0 0);transform:none}
-  @media (prefers-reduced-motion: reduce){
-    .confirm-pop,details[open ] > *:not(summary){animation:none}
-    html.js .reveal{opacity:1;clip-path:none;transform:none;transition:none}
-  }
-</style>
+<link rel="stylesheet" href="site.css" />
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
-<aside class="sidebar">
-  <a class="side-logo" href="index.html">bzyy0t</a>
-  <p class="side-tag">building from the ground up.</p>
-  <nav class="side-links" aria-label="Main">
-    <a href="index.html">home</a>
-    <a href="index.html#store">the courses</a>
-    <a href="tips.html" class="active">free game</a>
-    <a href="index.html#ask">ask me</a>
-    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
-  </nav>
-  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
-</aside>
+<a class="skip" href="#main">skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="top-logo" href="index.html">bzyy0t</a>
+    <nav class="top-links" aria-label="Main">
+      <a href="tips.html" aria-current="page">free game</a>
+      <a href="index.html#ask">ask me</a>
+      <a class="top-cta" href="index.html#store">the courses</a>
+    </nav>
+  </div>
+</header>
 
-<div class="main">
 <div class="wrap">
-  <main>
-    <!-- TIPS -->
+  <main id="main">
     <section class="section" id="tips">
       <div class="section-head">
-        <h2>free game.</h2>
+        <h1><span class="rainbow">free game.</span></h1>
         <p>new tip every day. no fluff, no filler — just what's actually working, while it's working.</p>
       </div>
 <!-- TIPS-INSERT-HERE -->
@@ -328,10 +166,12 @@
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
+<footer class="site-footer">
+  <div class="wrap">
     <div class="footer-inner">
-      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
+      <p>© bzyy0t — documenting the process.</p>
       <div class="footer-links">
         <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
         <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
@@ -340,10 +180,9 @@
         <a href="refunds.html">refunds</a>
       </div>
     </div>
-    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
-  </footer>
-</div>
-</div>
+    <p class="footer-fine">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
+  </div>
+</footer>
 <script>
 document.querySelectorAll('.egg-form').forEach(function(f){
   f.addEventListener('submit',function(e){
@@ -358,31 +197,6 @@ document.querySelectorAll('.egg-form').forEach(function(f){
       .catch(function(){ f.submit(); });
   });
 });
-</script>
-<script>
-/* ux pass — masked reveals on scroll */
-(function(){
-  if(!('IntersectionObserver' in window)){ return; }
-  var els=document.querySelectorAll('.section-head,.tip,.teaser');
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
-    });
-  },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
-  function sweep(){
-    els.forEach(function(el){
-      if(el.classList.contains('in')){ return; }
-      var r=el.getBoundingClientRect();
-      if(r.top < window.innerHeight * 0.94 && r.bottom > 0){ el.classList.add('in'); io.unobserve(el); }
-    });
-  }
-  setTimeout(sweep, 1200);
-  var ticking=false;
-  window.addEventListener('scroll', function(){
-    if(!ticking){ ticking=true; setTimeout(function(){ sweep(); ticking=false; }, 120); }
-  }, {passive:true});
-  els.forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
-})();
 </script>
 </body>
 </html>

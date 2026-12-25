@@ -27,151 +27,29 @@
 <meta name="twitter:title" content="bzyy0t — privacy policy." />
 <meta name="twitter:description" content="bzyy0t — privacy policy. what this site collects, why, and what happens to it. plain language." />
 <meta name="twitter:image" content="https://bzyy0t.lol/icon.webp" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="icon.webp" type="image/webp" />
+<link rel="apple-touch-icon" href="icon.webp" />
 <title>bzyy0t — privacy policy.</title>
-<style>
-  :root{
-    --bg:#ffffff;
-    --bg-soft:#f5f5f4;
-    --text:#0a0a0a;
-    --text-2:#525252;
-    --text-3:#737373;
-    --line:#e5e5e5;
-    --line-strong:#0a0a0a;
-    --btn-bg:#0a0a0a;
-    --btn-text:#ffffff;
-    --btn-outline:#0a0a0a;
-    --card:#ffffff;
-    --tag-bg:#0a0a0a;
-    --tag-text:#ffffff;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0a0a0a;
-      --bg-soft:#141414;
-      --text:#fafafa;
-      --text-2:#a3a3a3;
-      --text-3:#737373;
-      --line:#262626;
-      --line-strong:#fafafa;
-      --btn-bg:#fafafa;
-      --btn-text:#0a0a0a;
-      --btn-outline:#fafafa;
-      --card:#0a0a0a;
-      --tag-bg:#fafafa;
-      --tag-text:#0a0a0a;
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.5;
-    overflow-wrap:break-word;
-  }
-  a{color:inherit}
-  a:focus-visible,button:focus-visible,summary:focus-visible{
-    outline:2px solid var(--line-strong);outline-offset:3px;border-radius:4px;
-  }
-  section[id]{scroll-margin-top:24px}
-
-  /* sidebar */
-  .sidebar{
-    position:fixed;left:0;top:0;bottom:0;width:200px;z-index:10;
-    background:#0a0a0a;color:#fafafa;
-    display:flex;flex-direction:column;
-    padding:30px 24px 26px;
-  }
-  .side-logo{font-weight:800;letter-spacing:-0.04em;font-size:23px;text-decoration:none;color:#fafafa;line-height:1}
-  .side-tag{margin:8px 0 0;font-size:12px;color:#737373;line-height:1.5}
-  .side-links{display:flex;flex-direction:column;gap:2px;margin-top:38px}
-  .side-links a{
-    text-decoration:none;font-size:14.5px;color:#a3a3a3;
-    padding:9px 0;min-height:40px;display:flex;align-items:center;
-    transition:color .15s ease;
-  }
-  .side-links a:hover{color:#fafafa}
-  .side-links a.active{color:#fafafa;font-weight:600}
-  .side-links a.active::before{
-    content:"";width:5px;height:5px;border-radius:50%;background:#fafafa;
-    margin-right:10px;flex:none;
-  }
-  .side-foot{margin-top:auto;font-size:12px;color:#525252;line-height:1.6}
-  .main{margin-left:200px}
-  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
-  @media(max-width:860px){
-    .sidebar{
-      position:static;width:auto;
-      flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;
-      padding:16px 20px;
-    }
-    .side-tag{display:none}
-    .side-links{flex-direction:row;flex-wrap:wrap;gap:2px 6px;margin:0 0 0 auto}
-    .side-links a{padding:8px 8px;min-height:40px}
-    .side-foot{display:none}
-    .main{margin-left:0}
-    .wrap{padding:0 20px}
-  }
-
-  /* sections */
-  .section{padding:72px 0}
-  .section-head{margin-bottom:36px}
-  .section-head h2{font-size:32px;letter-spacing:-0.04em;line-height:1;margin:0;font-weight:700;text-transform:lowercase}
-  .section-head p{color:var(--text-2);margin:10px 0 0;font-size:16px;max-width:560px}
-
-  /* doc blocks (same rhythm as tips) */
-  .tip{border-top:1px solid var(--line);padding:22px 0 8px}
-  .tip p{margin:0 0 14px;color:var(--text-2);font-size:15.5px;line-height:1.65;max-width:680px}
-  .tip h3{margin:0 0 10px;font-size:22px;letter-spacing:-0.03em;text-transform:lowercase;color:var(--text)}
-
-  footer{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
-  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  .footer-inner p{margin:0;color:var(--text-2);font-size:14px}
-  .footer-links{display:flex;gap:8px;flex-wrap:wrap}
-  .footer-links a{padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px}
-
-  /* rainbow accent — a few pops only, used sparingly */
-  .rainbow-text{
-    background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00,#00c853,#00b0ff,#7a00ff,#ff004c);
-    background-size:300% 100%;
-    -webkit-background-clip:text;background-clip:text;
-    -webkit-text-fill-color:transparent;color:transparent;
-    animation:rainbow-shift 8s linear infinite;
-  }
-  @keyframes rainbow-shift{
-    0%{background-position:0% 50%}
-    100%{background-position:300% 50%}
-  }
-  @media (prefers-reduced-motion: reduce){
-    .rainbow-text{animation:none}
-    html{scroll-behavior:auto}
-  }
-</style>
+<link rel="stylesheet" href="site.css" />
 </head>
 <body>
-<aside class="sidebar">
-  <a class="side-logo" href="index.html">bzyy0t</a>
-  <p class="side-tag">building from the ground up.</p>
-  <nav class="side-links" aria-label="Main">
-    <a href="index.html">home</a>
-    <a href="index.html#store">the courses</a>
-    <a href="tips.html">free game</a>
-    <a href="index.html#ask">ask me</a>
-    <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
-  </nav>
-  <p class="side-foot">est. from zero.<br>no shortcuts sold here.</p>
-</aside>
+<a class="skip" href="#main">skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="top-logo" href="index.html">bzyy0t</a>
+    <nav class="top-links" aria-label="Main">
+      <a href="tips.html">free game</a>
+      <a href="index.html#ask">ask me</a>
+      <a class="top-cta" href="index.html#store">the courses</a>
+    </nav>
+  </div>
+</header>
 
-<div class="main">
 <div class="wrap">
-  <main>
+  <main id="main">
     <section class="section" id="privacy">
       <div class="section-head">
-        <h2>privacy policy.</h2>
+        <h1>privacy policy.</h1>
         <p>what this site collects, why, and what happens to it. plain language, no games. last updated: december 1, 2026.</p>
       </div>
 
@@ -229,10 +107,12 @@
       </article>
     </section>
   </main>
+</div>
 
-  <footer>
+<footer class="site-footer">
+  <div class="wrap">
     <div class="footer-inner">
-      <p>© bzyy0t — <span class="rainbow-text">documenting the process.</span></p>
+      <p>© bzyy0t — documenting the process.</p>
       <div class="footer-links">
         <a href="https://www.instagram.com/bzyy0t" target="_blank" rel="noopener">instagram ↗</a>
         <a href="https://discord.gg/SCJSWvHR55" target="_blank" rel="noopener">discord ↗</a>
@@ -241,9 +121,8 @@
         <a href="refunds.html">refunds</a>
       </div>
     </div>
-    <p style="margin-top:18px;font-size:12.5px;color:var(--text-3);line-height:1.6;max-width:640px">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
-  </footer>
-</div>
-</div>
+    <p class="footer-fine">building from the ground up. perspective, discipline &amp; daily mindset. products are digital downloads — pay by card, PDFs + audio land instantly.</p>
+  </div>
+</footer>
 </body>
 </html>
